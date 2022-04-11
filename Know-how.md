@@ -17,5 +17,5 @@
 
 # Updating a testEnvironment.zip
 Some changes are not pushed to the testEnvironment.zip after command `mvn package` because:
-### '/target/' folder needs to be updated - run `mvn clean package` not just `mvn package`
-### After running the test, the 'testEnvironment.zip' is loaded from the .m2 and not created - remove it from the .m2.
+- '/target/' folder needs to be updated - run `mvn clean package` not just `mvn package`
+- After running the test, the 'testEnvironment.zip' is loaded from the .m2 and not created - remove it from the .m2.
