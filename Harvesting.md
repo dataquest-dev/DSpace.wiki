@@ -9,4 +9,4 @@ Related issue: https://github.com/dataquest-dev/dspace-angular/issues/48
 5. harvest to the collection: `./dspace harvest -r -c 123456789/2 -a http://lindat.mff.cuni.cz/repository/oai/request -i hdl_11234_3430 -m dc -t 1 -e test@test.edu`
 
 **Unresolved problems:**
-- in the script harvest.sh are items harvested to the collection 123456789/2 but it works only in the first run because database remember all historical collection ids.
+- The script harvest.sh harvest the items to the collection 123456789/2 but it works only in the first run because database remember all historical collection ids.
