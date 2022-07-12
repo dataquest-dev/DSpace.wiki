@@ -7,6 +7,11 @@ Set input type to _`<input-type>autocomplete</input-type>`_ and the values will 
 - After typing the file URL click on the `**Save**` button and the file will be uploading. **If submission UI throws warning notification probably was typed wrong file URL**.
 - After uploading you should see the file in the bitstream.
 
+Possible issues:
+- Submission UI throws warning: 
+![image](https://user-images.githubusercontent.com/90026355/178491802-8e00bce0-0b34-43d1-ba0a-cf7dabbaac80.png)
+Solution: Probably the local metadata field is not updated in the database, you should run `dspace database migrate force` in the _[dspace]/bin_. Check wiki: [dspace database migrate force](https://github.com/dataquest-dev/DSpace/wiki/Know-how#how-to-create-a-custom-local-metadata)
+
 **Pay attention**: 
 * Do not forget change upload limit size on Nginx
 * Tomcat which is running on Docker could has a problem to load files from temp directory, in this case is needed to create some volume.
