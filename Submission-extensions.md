@@ -3,7 +3,7 @@ Set input type to _`<input-type>autocomplete</input-type>`_ and the values will 
 
 ## Upload the files which are bigger than maximum upload size.
 - If you want to upload file bigger than maximum upload size you must type the file URL to the input field: PHOTO
-- Only admin could see the input field where is typed file URL.
+- Only admin could see the input field where is typed file URL. NOTE: you must write **absolute path** to the file.
 - After typing the file URL click on the **Save** button then you could see:
 1. Loading bar near the `Save` button: 
 ![image](https://user-images.githubusercontent.com/90026355/178495316-33195c68-16f9-4b51-bfbc-35307d4dbc0d.png)
