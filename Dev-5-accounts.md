@@ -1,5 +1,5 @@
 ### Admin:
-Name: test@test.edu
+Name: test@admin.edu
 Password: admin
 
 ### User:
