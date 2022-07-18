@@ -8,6 +8,6 @@ In order to connect to database, follow these steps:
 2. Misc useful commands:
 	- `\dt` to see all tables
 	- `\d _tablename_ ` to describe table, e.g. `\d eperson`	
-- `select * from eperson;` to see all entries in eperson. Note the ; here, which is missing in \d commands.
+	- `select * from eperson;` to see all entries in eperson. Note the ; here, which is missing in \d commands.
 
 
