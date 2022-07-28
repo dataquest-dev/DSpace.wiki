@@ -1,7 +1,7 @@
 ### Admin:
-Name: test@admin.edu
+Name: test@test.edu
 Password: admin
 
 ### User:
-Name: test@user.com
+Name: user@test.edu
 Password: user
