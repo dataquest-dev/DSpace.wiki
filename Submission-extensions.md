@@ -13,7 +13,7 @@ Probably the local metadata field is not updated in the database, you should run
 3. Warning and Successful notifications: 
 ![image](https://user-images.githubusercontent.com/90026355/178495640-d2bb364a-145c-43a3-92a2-9430667aa7ad.png)
 It means you typed wrong path and the **file is not updating**!
-- After uploading you should see the file in the bitstream section.
+- After uploading you should see the file in the Uploaded files.
 
 **Pay attention**: 
 * Do not forget to change upload limit size on Nginx
