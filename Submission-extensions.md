@@ -16,5 +16,5 @@ It means you typed wrong path and the **file is not updating**!
 - After uploading you should see the file in the bitstream section.
 
 **Pay attention**: 
-* Do not forget change upload limit size on Nginx
+* Do not forget to change upload limit size on Nginx
 * Tomcat which is running on Docker could has a problem to load files from temp directory, in this case is needed to create some volume.
