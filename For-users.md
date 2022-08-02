@@ -1,8 +1,6 @@
 This part of wiki is for users of dspace
 
-
-
-## Uploading  files which are bigger than maximum upload size.
+# Uploading  files which are bigger than maximum upload size.
 - If you want to upload file bigger than maximum upload size you must type the file URL to the following input field: 
 
 ![image](https://user-images.githubusercontent.com/88670521/182344831-1f2bb603-0a59-4133-a508-4f9b197be05b.png)
@@ -30,7 +28,8 @@ It means wrong path path was specified and the **file is not updating**!
 
 - After uploading you should see the file in the Uploaded files.
 
-###Important: 
-* Do not forget to change upload limit size on Nginx
-* Tomcat which is running on Docker could have limited size and therefore attempts to upload big file to _/temp_ directory would fail. In this case,
+**Important:**
+ 
+- Do not forget to change upload limit size on Nginx
+- Tomcat which is running on Docker could have limited size and therefore attempts to upload big file to _/temp_ directory would fail. In this case,
 increase size or create new volume.
