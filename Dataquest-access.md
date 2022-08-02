@@ -9,10 +9,10 @@ Most important container is named _dspace_
 To log in to it, use `[sudo] docker exec -it dspace /bin/bash`
 
 ### Create big file in tomcat
-After logging in to dspace container according to abovementioned, go to _/usr/local/tomcat/temp_ and then call falloc:
+After logging in to dspace container according to abovementioned, go to _/usr/local/tomcat/temp_ and then call `fallocate`:
 ```
 cd /usr/local/tomcat/temp
-falloc -l 5G big_file.txt
+fallocate -l 5G big_file.txt
 ```
 
 # Accounts on [dev-5.pc](http://dev-5.pc/)
