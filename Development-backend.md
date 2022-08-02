@@ -3,14 +3,6 @@ Also checkout
 - [[CLI-commands]]
 
 
-[//]: # (This should be comment)
-[//]: # (This serves more like a future reference than actual table of contents)
-
-Contents:
-- [Database](#Database)
-- [Code](#Code)
-- [Harvesting](#Harvesting)
-
 # Database
 
 In order to connect to database, follow these steps:
