@@ -1,4 +1,4 @@
-Also checkout [Tips and tricks](wiki/Tips-and-tricks) [[Tips-and-tricks||Tips-and-tricks]]
+Also checkout [Tips and tricks](Tips-and-tricks) [[link text||Tips-and-tricks]]
 
 
 # Database
