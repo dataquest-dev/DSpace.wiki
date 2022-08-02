@@ -1,4 +1,7 @@
 Also checkout [Tips and tricks](Tips-and-tricks)
+Contents:
+[Database](#Database)
+[Code](#Code)
 
 # Database
 
