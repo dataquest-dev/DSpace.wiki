@@ -1,8 +1,10 @@
-## Nginx
+Instructions for installing this flavor of dspace
+
+# Nginx
 
 Setup that needs to be done in nginx:
 
-### CMDI data for machines
+## CMDI data for machines
 Returning just cmdi metadata must be ensured. 
 
 ```nginx
