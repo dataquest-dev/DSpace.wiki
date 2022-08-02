@@ -1,8 +1,8 @@
 # Docker on [dev-5.pc](http://dev-5.pc/)
 
 ## Github actions
-Root for github actions is _/opt/actions-runner-dq-1/_work/_
-Root for deploy dspace action is _/opt/actions-runner-dq-1/work/dspace-angular/dspace-angular/build-scripts/run_
+Root for github actions is _/opt/actions-runner-dq-1/\_work/_
+Root for deploy dspace action is _/opt/actions-runner-dq-1/\_work/dspace-angular/dspace-angular/build-scripts/run_
 
 ## Container names
 Most important container is named _dspace_
