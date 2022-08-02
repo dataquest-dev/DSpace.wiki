@@ -1,4 +1,4 @@
-#License
+# License
 
 If a file is taken from clarin, please include license like this:
 
