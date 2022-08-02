@@ -11,10 +11,13 @@ To log in to it, use `[sudo] docker exec -it dspace /bin/bash`
 
 ### Create big file in tomcat
 After logging in to dspace container according to abovementioned, go to _/usr/local/tomcat/temp_ and then call `fallocate`:
+
 ```
 cd /usr/local/tomcat/temp
 fallocate -l 5G big_file.txt
 ```
+
+When uploading this file thru GUI, (as specified [here](For-Users#Uploading-files-which-are-bigger-than-maximum-upload-size) )use path `/usr/local/tomcat/temp/big_file.txt`
 
 # Accounts on [dev-5.pc](http://dev-5.pc/)
 
