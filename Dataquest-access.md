@@ -17,7 +17,7 @@ cd /usr/local/tomcat/temp
 fallocate -l 5G big_file.txt
 ```
 
-When uploading this file thru GUI, (as specified [here](For-Users#Uploading-files-which-are-bigger-than-maximum-upload-size) )use path `/usr/local/tomcat/temp/big_file.txt`
+When uploading this file thru GUI, (as specified [here](For-Users#Uploading-files-which-are-bigger-than-maximum-upload-size)) use path `/usr/local/tomcat/temp/big_file.txt`
 
 # Accounts on [dev-5.pc](http://dev-5.pc/)
 
