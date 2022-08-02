@@ -33,4 +33,4 @@ It means wrong path path was specified and the **file is not updating**!
 - Do not forget to change upload limit size on Nginx
 - Tomcat which is running on Docker could have limited size and therefore attempts to upload big file to _/temp_ directory would fail. In this case,
 increase size or create new volume.
-- If you want to test this functionality, you can check out [this page](Dataquest#Create-big-file-in-tomcat)
+- If you want to test this functionality, you can check out [this page](Dataquest#create-big-file-in-tomcat)
