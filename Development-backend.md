@@ -1,3 +1,5 @@
+Also checkout (Tips and tricks)[wiki/Tips-and-tricks]
+
 # Database
 
 In order to connect to database, follow these steps:
