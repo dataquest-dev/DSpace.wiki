@@ -1,5 +1,11 @@
-Also checkout [Tips and tricks](Tips-and-tricks)
+Also checkout  
+- [Tips and tricks](Tips-and-tricks)
+- [[CLI-commands]]
 
+
+
+[//]: # (This should be comment)
+[//]: # (This serves more like a future reference than actual table of contents)
 Contents:
 - [Database](#Database)
 - [Code](#Code)
