@@ -18,7 +18,7 @@ That means that the file is uploading and everything is fine.
 ![image](https://user-images.githubusercontent.com/90026355/178491802-8e00bce0-0b34-43d1-ba0a-cf7dabbaac80.png)
 
 It's probable that the local metadata field is not updated in the database, you should run `dspace database migrate force` in the _[dspace]/bin_. 
-See more: [dspace database migrate force](https://github.com/dataquest-dev/DSpace/wiki/Developing-backend#Metadata)
+See more: [dspace database migrate force](Developing-backend#Metadata)
 
 3. Warning and Successful notifications: 
 
