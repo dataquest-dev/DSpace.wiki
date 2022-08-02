@@ -17,7 +17,7 @@ if ($query_string ~* "format=cmdi"){
 
 # if HTTP request to .../handle/123456/123456 contains header "Accept: application/x-cmdi+xml" or similar, redirect
 # to the same as above. 
-# http_ *name*of*header* return any header, in this case Accept:
+# http_*name*of*header* returns any header, in this case Accept:
 if ($http_accept ~ "(.*cmdi.xml*)"){
     rewrite ^/(.*)handle/(.*)$ http://$http_host/server/cmdi/oai-metadata?metadataPrefix=cmdi&handle=$2? redirect;
 }
