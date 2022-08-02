@@ -4,7 +4,8 @@ This part of wiki is for users of dspace
 
 ## Upload the files which are bigger than maximum upload size.
 - If you want to upload file bigger than maximum upload size you must type the file URL to the input field: 
-![image](https://user-images.githubusercontent.com/88670521/182344605-0533c639-abd4-43fa-a9a4-157e4c212cfa.png)
+![image](https://user-images.githubusercontent.com/88670521/182344831-1f2bb603-0a59-4133-a508-4f9b197be05b.png)
+
 - Only admin could see the input field where is typed file URL. NOTE: you must write **absolute path** to the file.
 - After typing the file URL click on the **Save** button then you could see:
 1. Loading bar near the `Save` button: 
