@@ -14,7 +14,7 @@ Contents:
 If you are interested in using dspace, check out [the part of wiki for users](wiki/For-Users).
 
 # Developers
-Check out [[Development frontend]] and [[Development-backend]]
+Check out [[Developing frontend]] and [[Developing-backend]]
 
 # Installing
 See [[Installation]]
