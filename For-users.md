@@ -30,10 +30,7 @@ It means wrong path path was specified and the **file is not updating**!
 
 - After uploading you should see the file in the Uploaded files.
 
-**Important**: 
+###Important: 
 * Do not forget to change upload limit size on Nginx
 * Tomcat which is running on Docker could have limited size and therefore attempts to upload big file to _/temp_ directory would fail. In this case,
 increase size or create new volume.
-
-## Define autocomplete input field
-Set input type to _`<input-type>autocomplete</input-type>`_ and the values will be loaded from the appropriate metadata field.
