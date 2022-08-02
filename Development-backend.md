@@ -11,7 +11,7 @@ In order to connect to database, follow these steps:
 	- `\d tablename` to describe table, e.g. `\d eperson`	
 	- `select * from eperson;` to see all entries in eperson. Note the *;* here, which is missing in `\d` commands.
 
-#Code
+# Code
 
 ## Define autocomplete input field
 In _dspace/config/submission-forms.xml_ set input type to `<input-type>autocomplete</input-type>` and the values will be loaded from the appropriate metadata field.
