@@ -11,3 +11,7 @@ dspace index-discovery -c
 
 **Update indexes:**
 dspace index-discovery
+
+# Create database dump
+`pg_dump --username "postgres" dspace > dspace-entities-[date].sql`
+Without --username it will take windows user and then it throws access denied error.
