@@ -22,6 +22,28 @@ Update Handle table - add an `url` column there.
 2. Rebuild [dspace-source] to generate fresh _dspace_ folder
 3. Run `dspace database migrate` command in the _dspace/bin_
 
+## Database dumps and migrations
+
+### Creating dump
+As described here https://www.postgresql.org/docs/current/backup-dump.html it is possible to create dump files and or load them.
+Creating dump is quite simple, just use `pg_dump -U dspace dspace > path/to/file.sql` . (NOTE: all programs/scripts are located in [postgres-installation]/bin, best to execute them from there)
+
+In command above, -U dspace means user dspace and second dspace is name of database. I found it easiest to use owner of database.
+
+### Importing dump
+
+To import database, it's important to drop all the tables, or alternatively whole database and recreate it.
+In order to drop and create again, log in as root `psql -U postgres`. You should then be prompted for password (for user of name postgres, which should be admin). After login check connection info by typing `\conninfo`. You must not be connected to database you want to drop. Also end any other programs that might be connected, in this scenario namely dspace backend. Drop database by issuing command `drop database dspace;`.
+
+To create new database, log out by typing `\q`. Then execute `createdb --username=postgres --owner=dspace --encoding=UNICODE dspace`.
+
+Log in again as postgres (`psql -U postgres`), change database to dspace `\connect dspace` and execute following command: `create extension pgcrypto;`
+
+Log out again (`\q`) and execute `λ psql -U postgres dspace < path/to/db_file.sql`. Then go to [dspace-installation]/bin and import database with this command `dspace database migrate force`. 
+
+Done.
+
+
 # Code
 
 ## Define autocomplete input field
