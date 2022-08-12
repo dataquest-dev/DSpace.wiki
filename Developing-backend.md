@@ -43,6 +43,7 @@ Log out again (`\q`) and execute `λ psql -U postgres dspace < path/to/db_file.s
 
 Done.
 
+[Database installation instructions, in case of first install.](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace#InstallingDSpace-BackendInstallation)
 
 # Code
 
