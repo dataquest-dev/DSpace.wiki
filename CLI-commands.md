@@ -1,7 +1,12 @@
 If not specified otherwise, `dspace` means `[dspace-installation-folder]\bin\dspace` CLI tool
 
-# Creating new user 
+# Creating users
+## Normal user
 `dspace user --add -m <E-MAIL> -g <FIRSTNAME> -s <SURNAME> -l en -p <PASSWORD>`
+
+## Admin
+`dspace create-administrator -e test@test.edu -f admin -l user -p admin -c en`
+
 
 # Reindex Solr indexes
 https://wiki.lyrasis.org/display/DSDOC7x/Discovery#Discovery-DiscoverySolrIndexMaintenance
