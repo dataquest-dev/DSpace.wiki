@@ -1,0 +1,15 @@
+There are many tests in dspace. Unit tests for both backend and frontend as well as integration tests. Then there are tests that run as Github actions.
+
+# Frontend Github actions tests
+
+Tests are run from [this docker compose](https://github.com/dataquest-dev/dspace-angular/blob/dtq-dev/docker/docker-compose-ci.yml). 
+In service `dspacedb` there is environment variable `LOADSQL` that loads SQL script which contains database dump. Tests will be run on this database.
+
+It is possible to change it by uploading it into [this release](https://github.com/dataquest-dev/DSpace/releases/tag/data).
+
+It was necessary to change entrypoint into service dspace, in order to create new metadata fields (added `force` after `dspace database migrate`).
+Let's hope this will never cause an issue again
+
+# Test database migrations
+
+Database migrations are in following folder (and subfolders) `dspace-api/src/main/resources/org/dspace/storage/rdbms/sqlmigration`. Subfolder `postgres` is used when dspace is installed and deployed, `h2` is used for tests with in-memory database. If migration is added to `postgres`, it needs to be added to `h2` as well.
