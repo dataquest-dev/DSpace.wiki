@@ -6,7 +6,7 @@
 
 ## General
 
-### Deploy to [dev-5](dev-5.pc)
+### Deploy to [dev-5](http://dev-5.pc)
 
 [![Deploy DSpace](https://github.com/dataquest-dev/dspace-angular/actions/workflows/deploy.yml/badge.svg)](https://github.com/dataquest-dev/dspace-angular/actions/workflows/deploy.yml)
 
