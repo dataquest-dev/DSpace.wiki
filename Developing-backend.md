@@ -22,7 +22,7 @@ Update Handle table - add an `url` column there.
 2. Rebuild [dspace-source] to generate fresh _dspace_ folder
 3. Run `dspace database migrate` command in the _dspace/bin_
 
-Changes in tests: [[Test database migrations]]
+Don't forget to change database for tests: [[Test]]
 
 ## Database dumps and migrations
 
