@@ -7,6 +7,8 @@ If not specified otherwise, `dspace` means `[dspace-installation-folder]\bin\dsp
 ## Admin
 `dspace create-administrator -e test@test.edu -f admin -l user -p admin -c en`
 
+# Reindex OAI-PMH indexes
+`dspace oai import -c`
 
 # Reindex Solr indexes
 https://wiki.lyrasis.org/display/DSDOC7x/Discovery#Discovery-DiscoverySolrIndexMaintenance
