@@ -20,6 +20,15 @@ Later we will be able to modify it, if need be.
 
 # Access 
 
+## Reindex github action
+
+When items are added and one needs them in OAI, when database must be migrated or solr indexes discovered, github action can be used:
+
+It is in dspace-angular repository. It is called __Reindex dev-5__ and only has _workflow_dispatch_ so it can only be triggered manually, here:
+
+![image](https://user-images.githubusercontent.com/88670521/185371733-67281e06-50cd-4262-93aa-586c05fd9c54.png)
+
+
 ## Docker on [dev-5.pc](http://dev-5.pc/)
 
 ### Github actions
