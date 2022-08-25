@@ -36,9 +36,16 @@ increase size or create new volume.
 - If you want to test this functionality, you can check out [this page](Dataquest#create-big-file-in-tomcat)
 
 # The Item Tombstones
-NOTE: The admin do not see the tombstone just the Item with the withdrawal message.
+**NOTE**: The admin do not see the tombstone just the Item with the withdrawal message.
 The Item could have 2 tombstones:
 1. If the Item is replaced the User/Anonym see: 
 ![image](https://user-images.githubusercontent.com/90026355/186650193-46829fa2-75c7-47dc-b7a9-f17b3dc31c7e.png)
 2. If the Item is withdrawn without/with the reason the User/Anonym see: 
 ![image](https://user-images.githubusercontent.com/90026355/186650326-4653ad5b-e728-4819-95bf-69d24dd9e625.png)
+
+How to add the specific tombstone to the Item.
+1. Withdraw the Item
+2.1. Replaced tombstone: 
+- Add the new destination to the Items metadata: `dc.relation.isreplacedby` and `dc.description.provenance`
+2.2. Withdrawn tombstone:
+- Add the reason to the Items metadata: `local.withdrawn.reason`
