@@ -43,9 +43,9 @@ The Item could have 2 tombstones:
 2. If the Item is withdrawn without/with the reason the User/Anonym see: 
 ![image](https://user-images.githubusercontent.com/90026355/186650326-4653ad5b-e728-4819-95bf-69d24dd9e625.png)
 
-How to add the specific tombstone to the Item.
+**How to add the specific tombstone to the Item.**
 1. Withdraw the Item
-2. Replaced tombstone: 
+2.1. Replaced tombstone: 
 - Add the new destination to the Items metadata: `dc.relation.isreplacedby` and `dc.description.provenance`
-2. Withdrawn tombstone:
+2.2. Withdrawn tombstone:
 - Add the reason to the Items metadata: `local.withdrawn.reason`
