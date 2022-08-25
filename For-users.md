@@ -46,8 +46,8 @@ The Item could have 2 tombstones:
 **How to add the specific tombstone to the Item.**
 1. Withdraw the Item
 
-**2.1. Replaced tombstone**: 
+2.1. Replaced tombston: 
 - Add the new destination to the Items metadata: `dc.relation.isreplacedby` and `dc.description.provenance`
 
-**2.2. Withdrawn tombstone**:
+2.2. Withdrawn tombstone:
 - Add the reason to the Items metadata: `local.withdrawn.reason`
