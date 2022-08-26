@@ -34,7 +34,7 @@ if ($http_accept ~ "(.*cmdi.xml*)"){
 
 There exists fear, that OAI might be unstable. Please check if OAI shows items after adding (or harvesting) many of them.
 They should be visible in OAI interface. If something is wrong, either empty site or Error number and short description
-will be shown. Check logs of apache-tomcat, try folders `/dspace/log` and `tomcat/logs' (in docker it's usually `/usr/local/tomcat/logs`).
+will be shown. Check logs of apache-tomcat, try folders `/dspace/log` and `tomcat/logs` (in docker it's usually `/usr/local/tomcat/logs`).
 
 
 [Inspired by clarin installation wiki](https://github.com/ufal/clarin-dspace/wiki/Installation)
