@@ -92,3 +92,5 @@ Some changes are not pushed to the testEnvironment.zip after command `mvn packag
 - After running the test, the 'testEnvironment.zip' is loaded from the .m2 and not created - remove it from the .m2.
 
 
+# License 
+To add license to files which miss it, call `mvn license:format`.
