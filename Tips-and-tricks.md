@@ -6,3 +6,9 @@ When there is error during build (e.g. checkstyle error), build can be resumed a
 
 therefore use 
 `mvn install -rf :name-of-project-failed` 
+
+# Skip checking of licensing headers
+`-Dlicense.skip` 
+
+# Skip checkstyle
+`-Dcheckstyle.skip`
