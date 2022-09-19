@@ -94,3 +94,7 @@ Some changes are not pushed to the testEnvironment.zip after command `mvn packag
 
 # License 
 To add license to files which miss it, call `mvn license:format`.
+
+# Integration Test errors
+### Expected object but was LinkedHashMap
+Use `Mathers.is` instead of `Matchers.hasItem`
