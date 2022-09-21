@@ -12,3 +12,7 @@ therefore use
 
 # Skip checkstyle
 `-Dcheckstyle.skip`
+
+# Import brackets
+InteliJ autogenerate import as `import {something} from ..` but DSpace has imports divided by space like `import { something } from ..`. To change this automatic generation follow this settings: 
+![image](https://user-images.githubusercontent.com/90026355/191485196-888323db-33b6-4c85-967e-0dc1a9cac6e6.png)
