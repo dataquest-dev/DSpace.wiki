@@ -13,3 +13,10 @@ Let's hope this will never cause an issue again
 # Test database migrations
 
 Database migrations are in following folder (and subfolders) `dspace-api/src/main/resources/org/dspace/storage/rdbms/sqlmigration`. Subfolder `postgres` is used when dspace is installed and deployed, `h2` is used for tests with in-memory database. If migration is added to `postgres`, it needs to be added to `h2` as well.
+
+# Delete and create database
+
+1. Drop database in pgAdmin4
+2. In PostgreSQL: createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+3. Create extension pgcrypto
+4. [dspace]/bin/dspace database migrate
