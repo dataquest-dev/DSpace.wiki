@@ -41,7 +41,7 @@ To create new database, log out by typing `\q`. Then execute `createdb --usernam
 
 Log in again as postgres (`psql -U postgres`), change database to dspace `\connect dspace` and execute following command: `create extension pgcrypto;`
 
-Log out again (`\q`) and execute `λ psql -U postgres dspace < path/to/db_file.sql`. Then go to [dspace-installation]/bin and import database with this command `dspace database migrate force` as well as discover indexes with `dspace index-discovery`. 
+Log out again (`\q`) and execute `psql -U postgres dspace < path/to/db_file.sql`. Then go to [dspace-installation]/bin and import database with this command `dspace database migrate force` as well as discover indexes with `dspace index-discovery`. 
 
 Done.
 
