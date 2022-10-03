@@ -98,3 +98,16 @@ To add license to files which miss it, call `mvn license:format`.
 # Integration Test errors
 ### Expected object but was LinkedHashMap
 Use `Mathers.is` instead of `Matchers.hasItem`
+
+# Create endpoint for new table in DB
+
+Necessary class for create new endpoint for new table in DB:
+1. Object class (Handle.java, Metadatavalue.java...) -> add it to hibernate.cfg
+2. DAO/Impl -> add it to core-dao-services.xml
+3. Service/Impl -> add it to core-services.xml
+4. RestRepository/IT
+5. Rest
+6. Converter
+7. Resource
+8. Builder
+9. ServiceFacotry/Impl -> add it to core-factory-services.xml
