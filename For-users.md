@@ -69,13 +69,15 @@ Internal handle is created automatically, when you create new dspace object (ite
 
 ![image](https://user-images.githubusercontent.com/107862249/194267627-0f5cba9a-fe6f-4055-9783-cea6f9270d93.png)
 
-1.2 Create internal handle
+1.2 Create external handle
 In `Manage handle`, there is the button for creating external handle: `New external handle`. When you click on it, you will see new form consists from two parts: `Handle` and `Url`. Each of them is a required field. To create new external handle, you have to click on button `Submit`. 
 You see this created external handle in list of handles. This handle has field `Internal` set to `No` and enter `URL`. The `Resource type` and `Resource id` isn't specified in this type of handle.
 
 ![image](https://user-images.githubusercontent.com/107862249/194267847-fdeafb88-e676-4de3-bec8-6fbd5c4bc57c.png)
+_The button for creating external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267749-893e21a9-c997-4a31-95ae-7efc8bbd41bf.png)
+_Form for creating external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267692-7e18e6c1-d017-4405-9b44-584805464071.png)
 
