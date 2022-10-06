@@ -53,7 +53,11 @@ The Item could have 2 tombstones:
 - Add the reason to the Items metadata: `local.withdrawn.reason`
 
 # Manage Handle table
-Clarin Dspace use two types of handles: internal handle (url is null) and external handle. You can see them in `Manage handles` section, which offers you the basic manipulation functions `Create external handle`, `Edit handle` and `Delete handle`. 
+
+Clarin Dspace use two types of handles: internal handle (url is null) and external handle. You can see them in `Manage handles` section, which consists from two parts: `Handle list`, which offers you the basic manipulation functions `Create external handle`, `Edit handle` and `Delete handle` and from `Global Actions` for changing global prefix. 
+
+## Handle List
+
 There you can see about each handle:
 - `handle` - persisted identifications
 - `Internal` - Yes/No
@@ -132,6 +136,10 @@ _The button for deleting handle_
 
 _The redirection on the uri consists of from deleted handle_
 
+## Global Actions
 
+You can change global prefix by clicking on button `Change handle prefix`. You will see form consists from `Old prefix` and `New prefix`. `Old prefix` represents current global prefix and `New prefix` represents global prefix, which you want to set up. When you mark option `Archive old handles?`, it will create new external handles with old handle prefix. Them url will redirect you to new created handles with new handle prefix.
 
+![image](https://user-images.githubusercontent.com/107862249/194322378-4441321b-750b-4607-90c3-578a08e4fbb8.png)
 
+_Form for changing global prefix_
