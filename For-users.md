@@ -55,11 +55,11 @@ The Item could have 2 tombstones:
 # Manage Handle table
 Clarin Dspace use two types of handles: internal handle (url is null) and external handle. You can see them in `Manage handles` section, which offers you the basic manipulation functions `Create external handle`, `Edit handle` and `Delete handle`. 
 There you can see about each handle:
-`handle` - persisted identifications
-`Internal` - Yes/No
-`URL` - url address referencing to handle
-`Resource type` - type of handle dspace object
-`Resource id` - dspace object id
+- `handle` - persisted identifications
+- `Internal` - Yes/No
+- `URL` - url address referencing to handle
+- `Resource type` - type of handle dspace object
+- `Resource id` - dspace object id
 ![image](https://user-images.githubusercontent.com/107862249/194264724-3f127ed6-8667-4aaa-8c4a-87d17d625acc.png)
 
 ### 1 Create
