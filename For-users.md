@@ -66,8 +66,10 @@ There you can see about each handle:
 1.1 Create internal handle
 Internal handle is created automatically, when you create new dspace object (item, collection...). You can see this created handle in the object metadata `dc.identifier.uri` or in `Manage handles` section. In internal handle, there is `Internal` set to `Yes` and assigned `Resource type`. `Url` address isn't specified in this type of handle.
 ![image](https://user-images.githubusercontent.com/107862249/194268563-0930a9a8-a7f0-4c38-8088-579ec01a73e5.png)
+_Metadata dc.identifier.uri of item consists from handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267627-0f5cba9a-fe6f-4055-9783-cea6f9270d93.png)
+_Internal handle_
 
 1.2 Create external handle
 In `Manage handle`, there is the button for creating external handle: `New external handle`. When you click on it, you will see new form consists from two parts: `Handle` and `Url`. Each of them is a required field. To create new external handle, you have to click on button `Submit`. 
@@ -80,6 +82,7 @@ _The button for creating external handle_
 _Form for creating external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267692-7e18e6c1-d017-4405-9b44-584805464071.png)
+_External handle_
 
 ### 2 Edit
 To edit the handle is necessary to mark this handle and push the button `Edit handle`. You will be redirect to page, where you can edit it.
