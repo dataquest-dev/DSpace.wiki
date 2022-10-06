@@ -60,15 +60,21 @@ There you can see about each handle:
 - `URL` - url address referencing to handle
 - `Resource type` - type of handle dspace object
 - `Resource id` - dspace object id
+
 ![image](https://user-images.githubusercontent.com/107862249/194264724-3f127ed6-8667-4aaa-8c4a-87d17d625acc.png)
+
+_Manage handles_
 
 ### 1 Create
 1.1 Create internal handle
 Internal handle is created automatically, when you create new dspace object (item, collection...). You can see this created handle in the object metadata `dc.identifier.uri` or in `Manage handles` section. In internal handle, there is `Internal` set to `Yes` and assigned `Resource type`. `Url` address isn't specified in this type of handle.
+
 ![image](https://user-images.githubusercontent.com/107862249/194268563-0930a9a8-a7f0-4c38-8088-579ec01a73e5.png)
+
 _Metadata dc.identifier.uri of item consists from handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267627-0f5cba9a-fe6f-4055-9783-cea6f9270d93.png)
+
 _Internal handle_
 
 1.2 Create external handle
@@ -76,45 +82,54 @@ In `Manage handle`, there is the button for creating external handle: `New exter
 You see this created external handle in list of handles. This handle has field `Internal` set to `No` and enter `URL`. The `Resource type` and `Resource id` isn't specified in this type of handle.
 
 ![image](https://user-images.githubusercontent.com/107862249/194267847-fdeafb88-e676-4de3-bec8-6fbd5c4bc57c.png)
+
 _The button for creating external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267749-893e21a9-c997-4a31-95ae-7efc8bbd41bf.png)
 _Form for creating external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194267692-7e18e6c1-d017-4405-9b44-584805464071.png)
+
 _External handle_
 
 ### 2 Edit
 To edit the handle is necessary to mark this handle and push the button `Edit handle`. You will be redirect to page, where you can edit it.
 
 ![image](https://user-images.githubusercontent.com/107862249/194295816-071d2ad1-eff4-440f-a104-0680b9c28058.png)
+
 _The button for editing handle_
  
 2.1 Edit internal handle
 You can see `handle`, `Resource type` and `Resource id` of modified handle. You can edit only handle. Other fields are read-only. There is the option that allow you to archive handle: `Archive handle?`. When you mark it, it creates new external handle with old handle and url. This url redirects you to edited handle. Old uri of that changed handle after archive you can see in handle metadata `dc.identifier.other` too.
 
 ![image](https://user-images.githubusercontent.com/107862249/194294101-5c82b986-47ee-4147-bd84-174aa74fc2b0.png)
-_Editation of internal handle_
+
+_For for editing the internal handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194294269-51bab40a-2308-49af-88ed-f44571e6ef5b.png)
+
 _Edited handle and new handle created by archiving_
 
 2.2 Edit external handle
 You can see `Handle` and `URL` of modified handle. There is option to archive handle too. When you mark it, a new external handle will be created with old handle and url, which redirect you to set handle.
 
 ![image](https://user-images.githubusercontent.com/107862249/194295017-844558da-810b-4c10-a9de-f6497f88ed90.png)
-_Editation of external handle_
+
+_Form for editing the external handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194295228-d3152b69-aec3-4abc-b195-c8ac07d47306.png)
+
 _Edited handle and new handle created by archiving_
 
 ### 3 Delete
 For deleting handle you have to mark this handle and push button `Delete`. When you do this operation, you have to be very carefull! You delete handle only from handle table. There will be still dspace object, whose will `uri` consist from this handle .But the redirection to this uri will not work.
 
 ![image](https://user-images.githubusercontent.com/107862249/194295850-7a54c48f-af46-46e9-956e-e3d92e57026a.png)
+
 _The button for deleting handle_
 
 ![image](https://user-images.githubusercontent.com/107862249/194303223-be0cd9a2-fd04-4ba2-8760-f6e9535f5604.png)
+
 _The redirection on the uri consists of from deleted handle_
 
 
