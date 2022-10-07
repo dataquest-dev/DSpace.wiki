@@ -1,5 +1,7 @@
 # Maintain postgres
 ## Stop DB
-docker exec -it --user postgres <DOCKER_ID> bash
+docker exec -it --user postgres <CONTAINER_ID> bash
+## Create DB
+docker exec -it <CONTAINER_ID> createdb --username=dspace --owner=dspace --encoding=UNICODE dspace
 ## Run psql command in the docker
 docker exec -it <CONTAINER_ID> psql -U dspace -d postgres -c "DROP DATABASE dspace;
