@@ -10,4 +10,4 @@ docker exec -it <CONTAINER_ID> psql -U dspace -d postgres -c "DROP DATABASE dspa
 ### Connect to the dspace database
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace bash
 ### Select from dspace database
-docker exec -it 72849f84e051 psql -U dspace -d dspace -c "SELECT * FROM handle"
+docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "SELECT * FROM handle"
