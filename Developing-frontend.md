@@ -6,4 +6,7 @@
 # How to test async observables
 1. Use `fixture.whenStable().then(() => {`
 2. Maybe it throw error `An error was thrown in afterAll ` then check this stackoverflow [thread](https://stackoverflow.com/questions/51543241/angular-6-unit-tests-an-error-was-thrown-in-afterall-nreferenceerror-cant-fin).   `afterEach(() => {fixture.destroy();});` solved this error.
+
+# Frequent test error:
+`this.translate.get is not a function` - maybe do not define a new translateServiceStub but use `TranslateModule.forRoot(),` in the imports.
  
