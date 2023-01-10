@@ -1,0 +1,3 @@
+## Failing integration tests
+- WorkspaceItemRestRepositoryIT.lookupPubmedMetadataTest is still failing in vanilla DSpace also.
+- WorkspaceItemRestRepositoryIT.createPubmedWorkspaceItemFromFileTest is failing after some our change. If is run only this test it pass but if are run all tests it pass. The test fail in the `PubmedImportMetadataSourceServiceImpl.splitToRecords`, row 329, code: `OMElement element = records.getDocumentElement();`
