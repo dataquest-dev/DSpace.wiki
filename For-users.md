@@ -161,3 +161,11 @@ _The button for changing global prefix_
 ![image](https://user-images.githubusercontent.com/107862249/194322378-4441321b-750b-4607-90c3-578a08e4fbb8.png)
 
 _Form for changing global prefix_
+
+
+## Add featured services into Item
+- The featured services are showed in the Item refbox: 
+![image](https://user-images.githubusercontent.com/90026355/212716605-bc336498-7a11-4f6a-8e5e-aabeebd76ac3.png)
+1. Go to the Item Edit page
+2. Add a new metadata to the Item in the format `local.featuredService.<FEATURED_SERVICE_NAME>`, value must be in the format `<COUNTRY>|<SERVICE_URL>`. Example: ![image](https://user-images.githubusercontent.com/90026355/212716989-b16c7b61-4823-48b4-96cf-ad8e1342b27d.png)
+
