@@ -1,6 +1,6 @@
 # Laggy dspace
 ## solr memory
-DSpace uses solr for searches and caches some data. If many users add extremely long text data or create items with extremely long descriptions (or other fields), solr might have trouble with memory and might crash.
+DSpace uses solr for searches and for caching some data. If many users add extremely long text data or create items with extremely long descriptions (or other fields), solr might have trouble with memory and might crash.
 ### How to detect
 DSpace appears non-functional, impossible to find communities, collections, items.. when clicking on [Catalogue](http://dev-5.pc/community-list):
 ![image](https://user-images.githubusercontent.com/88670521/217223557-ad66d58f-90f3-4116-96b8-764570b40458.png)
