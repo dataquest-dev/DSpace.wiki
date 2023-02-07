@@ -14,6 +14,7 @@ Nothing. Solr will restart itself and work normally in a few tens of seconds or 
 ##### Check memory
 Check and/or increase memory. To check, enter solr docker `docker exec -it dspacesolr bash` and execute `solr status`
 ![image](https://user-images.githubusercontent.com/88670521/217224229-964141aa-9c2e-4502-b602-b0844764440a.png)
+
 last line shows currently used memory and max memory. If it's low, it can be increased
 ##### Increase memory
 In our case, docker-compose-rest.yml must be modified. 
