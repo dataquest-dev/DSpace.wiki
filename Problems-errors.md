@@ -7,6 +7,15 @@ DSpace appears non-functional, impossible to find communities, collections, item
 
 site is just loading and no results are visible
 
+### How to check in logs (in docker)
+Solr creates a file each time it crashes due to OOM (Out of Memory). It can be found by entering solr docker `docker exec -it dspacesolr /bin/bash`
+and checking contents of `/var/solr/logs`. Those are OOM files with date. (Contents are not important, just check if files are present)
+
+![image](https://user-images.githubusercontent.com/88670521/217227317-a9ec0de5-00b4-469b-a17f-fc746a9f9912.png)
+
+Note that time might be different (wrong timezones and such) so if you know exactly when it happened, hours might be off, but minutes should be fine.
+
+
 ### What to do? (in docker environment)
 #### Short term
 Nothing. Solr will restart itself and work normally in a few tens of seconds or minutes. It might happen that it fails several times in a row for the same entry, but it will resolve the problem eventually.
