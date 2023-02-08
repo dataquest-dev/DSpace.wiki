@@ -46,24 +46,24 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{background:yellow;
 	mso-pattern:black none;}
-.xl64
+.xl66
 	{font-family:Calibri, sans-serif;
 	mso-font-charset:238;
 	text-align:left;
 	vertical-align:middle;
 	padding-left:45px;
 	mso-char-indent-count:5;}
-.xl65
+.xl67
 	{font-family:Calibri, sans-serif;
 	mso-font-charset:238;
 	vertical-align:middle;}
-.xl66
+.xl68
 	{font-family:Calibri, sans-serif;
 	mso-font-charset:238;}
-.xl67
+.xl69
 	{color:#24292F;
 	font-size:10.0pt;
 	font-family:Consolas, monospace;
@@ -80,69 +80,64 @@ td
 
 
 
-  |   |   |   |   | Clarin5 | Clarin7 | Data | Mapped | Class | Api | Error | Notes
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  |   |   |   |   | bitstream | yes | yes |   |   |   |   |  
-  |   |   |   |   | bitstreamformatregistry | yes | yes | yes | BitstreamFormatRestRepository | api/core/bitstreamformats |   | BitstreamFormatRest - extensions?
-  |   |   |   |   | bundle | yes | yes |   |   |   |   |  
-  |   |   |   |   | bundle2bitstream | yes | yes |   |   |   |   |  
-  |   |   |   |   | checksum_history | yes | no |   |   |   |   |  
-  |   |   |   |   | checksum_results | yes | no |   |   |   |   |  
-  |   |   |   |   | collection | yes | yes |   | CollectionRestRepository |   |   | dc.description   - metadata
-  |   |   |   |   | collection2item | yes | no |   |   |   |   |  
-  |   |   |   |   | collection_item_count | no | no |   |   |   |   |  
-  |   |   |   |   | communities2item | no | no |   |   |   |   |  
-  |   |   |   |   | community | yes | error |   | CommunityRestRepository |   | missing data    - error migration 1e
-  |   |   |   |   | community2collection | yes | error or no |   |   |   |   |  
-  |   |   |   |   | community2community | yes | yes |   |   |   |   |  
-  |   |   |   |   | collection_item_count | no | no |   |   |   |   |  
-  |   |   |   |   | doi | yes | no |   |   |   |   |  
-  |   |   |   |   | eperson | yes | yes | yes | EPersonRestRepsitory | api/core/epersons |   |  
-  |   |   |   |   | epersongroup | yes | yes | yes | GroupRestRepository | api/core/groups |   |  
-  |   |   |   |   | epersongroup2eperson | yes | yes |   |   | POST /api/eperson/groups/<:groupuuid>/epersons |   |  
-  |   |   |   |   | epersongroup2workspaceitem | yes | no |   |   |   |   |  
-  |   |   |   |   | fileextenstion | yes | yes |   |   |   |   |  
-  |   |   |   |   | group2group | yes | yes |   |   | /api/eperson/groups/<:parentgroupuuid>/subgroups |   |  
-  |   |   |   |   | group2groupcache | yes | yes |   |   |   |   |  
-  |   |   |   |   | handle | yes | yes |   |   |   |   |  
-  |   |   |   |   | harvested_collection | yes | no |   |   |   |   |  
-  |   |   |   |   | harvested_item | yes | no |   |   |   |   |  
-  |   |   |   |   | item | yes | yes |   |   | POST /api/core/collections/<:uuid>/itemtemplate |   | The properties inArchive, discoverable, withdrawn can be omitted or   false, but not true
-  |   |   |   |   | item2bundle | yes | yes |   |   |   | 298   (getInarchive == false)
-  |   |   |   |   | metadatafieldregistry | yes | yes | yes | MetadataFieldRestRepository | api/core/metadatafields |   |  
-  |   |   |   |   | metadataschemaregistry | yes | yes | yes | MetadataSchemaRestRepository | api/cre/metadataschemas |   |  
-  |   |   |   |   | metadatavalue | yes | yes |   |   |   |   |  
-  |   |   |   |   | most_recent_checksum | yes | yes |   |   |   |   |  
-  |   |   |   |   | registrationdata | yes | yes | yes | RegistrationrestRepository | api/eperson/registrations |   |  
-  |   |   |   |   | requestitem | yes | no |   |   |   |   |  
-  |   |   |   |   | resourcepolicy | yes | yes |   |   |   |   |  
-  |   |   |   |   | schema_version | yes | yes |   |   |   |   |  
-  |   |   |   |   | subscription | yes | yes |   |   |   |   |  
-  |   |   |   |   | tasklistitem | no | yes |   |   |   |   |  
-  |   |   |   |   | userconnection | no | yes |   |   |   |   |  
-  |   |   |   |   | versionhistory | yes | no |   | VersionHistoryRestRepository |   |   |  
-  |   |   |   |   | versionitem | yes | no |   |   |   |   |  
-  |   |   |   |   | webapp | yes | yes |   |   |   |   |  
-  |   |   |   |   | workflowitem | no | yes |   |   |   |   |  
-  |   |   |   |   | workspaceitem | yes | yes |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   | license_definition | yes | yes | yes | ClarinLicenseImportController | api/import/licenses |   |  
-  |   |   |   |   | license_file_download_statistic | no | yes |   |   |   |   |  
-  |   |   |   |   | license_label | yes | yes | yes | ClarinLicenseImportController | api/import/labels |   |  
-  |   |   |   |   | license_label_extended_mapping | yes | yes | yes | ClarinLicenseImportController | api/import/extendedMappings |   |  
-  |   |   |   |   | license_resource_mapping | yes | yes |   |   |   |   |  
-  |   |   |   |   | license_ressource_user_allowance | yes | yes |   |   |   |   |  
-  |   |   |   |   | organization | no | yes |   |   |   |   |  
-  |   |   |   |   | piwik_report | no | yes |   |   |   |   |  
-  |   |   |   |   | shibboleth_attribute_mapping | no | yes |   |   |   |   |  
-  |   |   |   |   | user_metadata | yes | yes |   |   |   |   |  
-  |   |   |   |   | user_registration | yes | yes |   |   |   |   |  
-  |   |   |   |   | verification_token | yes | yes |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   | Summary yes: | 45 |   |   |   |   |   |  
-  |   |   |   |   | Summary no: | 7 |   |   |   |   |   |  
-  |   |   |   |   | Summary no empty: | 34 |   |   |   |   |   |  
+Clarin5 | Clarin7 | Data | Mapped | Class | Api | Error | Notes
+-- | -- | -- | -- | -- | -- | -- | --
+bitstream | yes | yes |   |   |   |   |  
+bitstreamformatregistry | yes | yes | yes | BitstreamFormatRestRepository | api/core/bitstreamformats |   | BitstreamFormatRest - extensions?
+bundle | yes | yes |   |   |   |   |  
+bundle2bitstream | yes | yes |   |   |   |   |  
+checksum_history | yes | no |   |   |   |   |  
+checksum_results | yes | no |   |   |   |   |  
+collection | yes | yes |   | CollectionRestRepository |   | dc.description   - metadata
+collection2item | yes | no |   |   |   |   |  
+collection_item_count | no | no |   |   |   |   |  
+communities2item | no | no |   |   |   |   |  
+community | yes | error |   | CommunityRestRepository | missing data    - error migration 1e
+community2collection | yes | error or no |   |   |   |   |  
+community2community | yes | yes |   |   |   |   |  
+collection_item_count | no | no |   |   |   |   |  
+doi | yes | no |   |   |   |   |  
+eperson | yes | yes | yes | EPersonRestRepsitory | api/core/epersons |   |  
+epersongroup | yes | yes | yes | GroupRestRepository | api/core/groups |   |  
+epersongroup2eperson | yes | yes |   |   | POST   /api/eperson/groups/<:groupuuid>/epersons
+epersongroup2workspaceitem | yes | no |   |   |   |   |  
+fileextenstion | yes | yes |   |   |   |   |  
+group2group | yes | yes |   |   | /api/eperson/groups/<:parentgroupuuid>/subgroups
+group2groupcache | yes | yes |   |   |   |   |  
+handle | yes | yes |   |   |   |   |  
+harvested_collection | yes | no |   |   |   |   |  
+harvested_item | yes | no |   |   |   |   |  
+item | yes | yes |   |   | POST   /api/core/collections/<:uuid>/itemtemplate | The properties inArchive, discoverable, withdrawn can be omitted or   false, but not true
+item2bundle | yes | yes |   |   |   | 298   (getInarchive == false)
+metadatafieldregistry | yes | yes | yes | MetadataFieldRestRepository | api/core/metadatafields |   |  
+metadataschemaregistry | yes | yes | yes | MetadataSchemaRestRepository | api/cre/metadataschemas |   |  
+metadatavalue | yes | yes |   |   |   |   |  
+most_recent_checksum | yes | yes |   |   |   |   |  
+registrationdata | yes | yes | yes | RegistrationrestRepository | api/eperson/registrations |   |  
+requestitem | yes | no |   |   |   |   |  
+resourcepolicy | yes | yes |   |   |   |   |  
+schema_version | yes | yes |   |   |   |   |  
+subscription | yes | yes |   |   |   |   |  
+tasklistitem | no | yes |   |   |   |   |  
+userconnection | no | yes |   |   |   |   |  
+versionhistory | yes | no |   | VersionHistoryRestRepository |   |  
+versionitem | yes | no |   |   |   |   |  
+webapp | yes | yes |   |   |   |   |  
+workflowitem | no | yes |   |   |   |   |  
+workspaceitem | yes | yes |   |   |   |   |  
+  |   |   |   |   |   |   |  
+license_definition | yes | yes | yes | ClarinLicenseImportController | api/import/licenses |   |  
+license_file_download_statistic | no | yes |   |   |   |   |  
+license_label | yes | yes | yes | ClarinLicenseImportController | api/import/labels |   |  
+license_label_extended_mapping | yes | yes | yes | ClarinLicenseImportController | api/import/extendedMappings |   |  
+license_resource_mapping | yes | yes |   |   |   |   |  
+license_ressource_user_allowance | yes | yes |   |   |   |   |  
+organization | no | yes |   |   |   |   |  
+piwik_report | no | yes |   |   |   |   |  
+shibboleth_attribute_mapping | no | yes |   |   |   |   |  
+user_metadata | yes | yes |   |   |   |   |  
+user_registration | yes | yes |   |   |   |   |  
+verification_token | yes | yes |   |   |   |   |  
 
 
 
