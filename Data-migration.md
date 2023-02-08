@@ -157,3 +157,8 @@ verification_token | yes | yes |   |   |   |   |  
 </body>
 
 </html>
+
+Summary:
+Missing tables in dspace7: 7
+Not empty tables: 34
+Done tables (with questions): 9
