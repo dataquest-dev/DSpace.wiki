@@ -28,3 +28,5 @@ After finishing debugging, issue command
 `sudo docker exec -d dspace /usr/local/tomcat/bin/undebug.sh` 
 
 to forbid debugging connections.
+
+Note: Please wait between issuing commands for redebug and undebug at least for a minute or ensure through `docker logs dspace` that server is running, before issuing the commands. 
