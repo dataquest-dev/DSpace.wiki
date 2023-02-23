@@ -16,7 +16,15 @@ docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "ALTER SEQUENCE <SEQU
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "UPDATE <TABLE_NAME> SET <ID_COLUMN>=nextval('<SEQUENCE_NAME>');"
 ### Connect to debug directly on dev-5
 It is possible to allow debug connection to dev-5. 
-It is necessary to issue command `sudo docker exec -d dspace /usr/local/tomcat/bin/redebug.sh` on dev-5 ssh command line.
+It is necessary to issue command 
+
+`sudo docker exec -d dspace /usr/local/tomcat/bin/redebug.sh` 
+
+on dev-5 ssh command line.
 Then it is possible to connect with following configuration:
 ![image](https://user-images.githubusercontent.com/88670521/220859449-d43c89a1-484e-468c-b4ae-1c85d533ed13.png)
-After finishing debugging, issue command `sudo docker exec -d dspace /usr/local/tomcat/bin/undebug.sh` to forbid debugging connections.
+After finishing debugging, issue command
+
+`sudo docker exec -d dspace /usr/local/tomcat/bin/undebug.sh` 
+
+to forbid debugging connections.
