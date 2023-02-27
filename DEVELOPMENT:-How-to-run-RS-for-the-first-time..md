@@ -39,3 +39,5 @@
 > 0. **IMPORTANT:** If the `build-configs/_deploy/` folder is missing the `frontend` folder, at first run the gradle action `copyFrontend`.
 > 1. Prepare `.env` file by running the gradle task `generateFrontendEnv-.env`.
 > 2. It will generate `.env` file to the `build-configs/_deploy/frontend/.env` from there copy it to the `/build-blocks/frontend/` and update the properties.
+> 3. Go to `/build-blocks/frontend/` and run the command in the CLI `npm install`
+> 4. Run the command `npm run dev`
