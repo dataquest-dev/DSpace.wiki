@@ -3,4 +3,4 @@
 > 2. Checkout existing customer project to the RS - run the gratle task `gradlew installExisting -Prepo="git@github:company/repo.git" -Pbranch=sample-branch`
 
 ***
-
+2. There should be generated `customers` folder in the project structure. Now add the `.env` file to the generated project `customers/<GENERATED_PROJECT_NAME>/`
