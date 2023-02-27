@@ -32,4 +32,4 @@
 **NOTE:** It could throw an error: 'No such container `dev-postgres`', it's because the docker network `dtq-int` doesn't exists, just create a network `dtq-int` rerun the gradle task `generateDatabaseDump` and in will work.
 
 ***
-8. 
+8. Now the RS is ready for start. Run the gradle task `run-Dev`.
