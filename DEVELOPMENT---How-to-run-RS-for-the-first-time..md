@@ -27,3 +27,4 @@
 ![image](https://user-images.githubusercontent.com/90026355/221582727-763b9cef-60e4-4576-a50f-c41668a56dad.png)
 
 ***
+7. Run gradle task `generateDatabaseDump` to create some data for the database. 
