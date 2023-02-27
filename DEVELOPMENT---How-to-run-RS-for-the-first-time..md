@@ -28,3 +28,7 @@
 
 ***
 7. Run gradle task `generateDatabaseDump` to create some data for the database. 
+**NOTE:** It could throw an error: 'No such container `dev-postgres`', in that case run the gradle task `run-Dev` and then again try to generate database dump.
+
+***
+8. 
