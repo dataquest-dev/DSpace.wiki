@@ -23,4 +23,7 @@
 > 1. Create `gradle.properties` file with the text `installation=build` to the RS project. This setting allows building images locally instead of deploying where the images > are fetched from the dockerhub.
 
 ***
-6. 
+6. Refresh Gradle tasks:
+![image](https://user-images.githubusercontent.com/90026355/221582727-763b9cef-60e4-4576-a50f-c41668a56dad.png)
+
+***
