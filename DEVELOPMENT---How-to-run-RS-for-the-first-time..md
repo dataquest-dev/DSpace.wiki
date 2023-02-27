@@ -20,7 +20,7 @@
 
 ***
 5. Necessary settings for local development:
-> 1. Create `settings.gradle` file with the text `installation=build`. This setting allows building images locally instead of deploying where the images > are fetched from the dockerhub.
+> 1. Create `gradle.properties` file with the text `installation=build`. This setting allows building images locally instead of deploying where the images > are fetched from the dockerhub.
 
 ***
 6. 
