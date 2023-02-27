@@ -13,7 +13,9 @@
 > 1. Create `settings.gradle` file with the text `installation=build`. This setting allows building images locally instead of deploying where the images > are fetched from the dockerhub.
 > 2. Some project dependencies are loaded from the Nexus. Create`dtq.gradle` file into `C:/<USER>/dtq/dtq.gradle` with text:
 `ext.nexusUrl = "http://dev-5.pc:8081/repository/dtq-rockycube/"`
+
 `ext.nexusPassword = "d@t2Qu3sTBr8t2lPassw0rD"`
+
 `ext.nexusUsername = "admin"`
 ***
 5. 
