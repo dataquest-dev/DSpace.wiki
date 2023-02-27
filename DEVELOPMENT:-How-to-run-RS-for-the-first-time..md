@@ -33,3 +33,8 @@
 
 ***
 8. Now the RS is ready for start. Run the gradle task `run-Dev`.
+
+***
+9. The RS is running but without frontend, you must run it separately by following these instructions:
+> 1. Prepare `.env` file by running the gradle task `generateFrontendEnv-.env`.
+> 2. It will generate `.env` file to the `build-configs/_deploy/frontend/.env` from there copy it to the `/build-blocks/frontend/` and update the properties.
