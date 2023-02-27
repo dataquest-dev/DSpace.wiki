@@ -13,7 +13,7 @@
 > 2. Checkout existing customer project to the RS - run the gratle task `gradlew installExisting -Prepo="git@github:company/repo.git" -Pbranch=sample-branch`
 
 ***
-3. There should be generated `customers` folder in the project structure. Now add the `.env` file to the generated project `customers/<GENERATED_PROJECT_NAME>/`
+3. There should be generated `customers` folder in the project structure. Now add the `.env` file to the generated project `customers/`
 
 ***
 4. Build the customers project by the gradle task `checkoutAndUpdateComponents`. It will generate the project blocks to the `build-blocks` folder e.g., 'frontend',..
