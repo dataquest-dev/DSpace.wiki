@@ -1,6 +1,6 @@
 ### Why this exists
 When pushing our code to customer, we don't want some of our files (scripts, custom github actions) to be pushed. 
-Specific examples are from pushing our changes to ufal. If you are merging for another client, you have to replace
+Specific examples in this tutorial are from pushing our changes to ufal. If you are merging for another client, you have to replace
 ufal accordingly (but you can still use branch `prep-ufal-upstream` if you see fit)
 
 ### Overview
