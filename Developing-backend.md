@@ -105,6 +105,7 @@ Necessary class for create new endpoint for new table in DB:
 1. Object class (Handle.java, Metadatavalue.java...) -> add it to hibernate.cfg
 2. DAO/Impl -> add it to core-dao-services.xml
 3. Service/Impl -> add it to core-services.xml
+Note: If the service wants to catch the protected constructor of object, it mast be in package org.dspace.content!
 4. RestRepository/IT
 5. Rest
 6. Converter
