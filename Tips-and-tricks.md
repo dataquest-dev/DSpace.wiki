@@ -13,7 +13,7 @@ therefore use
 # Skip checkstyle
 `-Dcheckstyle.skip`
 
-#Non stop on failure
+# Non stop on failure
 `-fae`
 
 # Import brackets
