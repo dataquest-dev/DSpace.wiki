@@ -113,7 +113,7 @@ Note: If the service wants to catch the protected constructor of object, it mast
 8. Builder
 9. ServiceFacotry/Impl -> add it to core-factory-services.xml
 
-# Configure special step e.g. Notice for the specific collection
+# Configure special step e.g. Notice in the submission process for the specific collection
 
 1. Create a collection - you need to have a handle of that collection
 2. Configure a new submission process in the `item-submission.xsl` file e.g., https://github.com/dataquest-dev/DSpace/pull/231/files#diff-cbecd668e9534b5ef05a6d8838b62d5f2c3f2ea46fdb1e2f980a2cffeee51d4dR368
