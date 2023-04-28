@@ -1,1 +1,1 @@
-Migration info is in [the Teams wiki.](https://github.com/dataquest-dev/dspace-python-api/wiki/DSpace-migration)
+Migration info is in [dspace-python-api repository](https://github.com/dataquest-dev/dspace-python-api/wiki/DSpace-migration)
