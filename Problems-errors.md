@@ -30,6 +30,11 @@ In our case, docker-compose-rest.yml must be modified.
 https://github.com/dataquest-dev/dspace-angular/blob/bf743b702de6b09c292911d14f6771b42b37e5c9/docker/docker-compose-rest.yml#L116
 Command `solr -f -m 4g` (where -m 4g is argument specifying 4GB of memory) can be modified to for example `solr -f -m 8g`. Then rerun deploy of dspace, preferably from github action on front-end repository. Similar procedure is to be expected when running outside of docker.
 
+### FE Integration tests: http://127.0.0.1:8080/server/api/core/sites timed out on retry 6 of 5
+![image](https://github.com/dataquest-dev/DSpace/assets/90026355/75120026-1615-4110-8482-036b52a0e428)
+**Reason:** FE tests use database dump which is not up to date with BE docker test image.
+**Solution:** You must update test BE docker - update branch `dtq-dev`
+
 
 # Known Errors
 ## Failing integration tests
