@@ -1,10 +1,16 @@
-## importing data to dev-5
+## Importing data to dev-5
 If you want to import data to dev-5, first you need erased database. 
 Go to dspace-angular repo, click Actions, select Erase Database and dispatch the run.
+
+![image](https://github.com/dataquest-dev/DSpace/assets/88670521/7053f5a9-c733-4ae1-b7a5-fb0b114bccdc)
+
+
 Note, this assumes running dspace on dev-5. If it is not running, first dispatch deploy dspace
 Also note that things take time. 2 or 3 minutes should suffice in each case...
 
-Then you can import from python api with action import data to dev-5.
+Then you can import from python api. Since we want to import sensitive data, that cannot be uploaded
+anywhere, data import must run locally. Download dspace python api project, set `data_import_location`
+in `const.py` and run in Docker like usual. 
 
 ## Maintain postgres
 ### Stop DB
