@@ -1,3 +1,10 @@
+## importin to dev-5
+If you want to import data to dev-5, first you need erased database. 
+Go to dspace-angular repo, click Actions, select Erase Database and dispatch the run.
+Note, this assumes running dspace on dev-5. If it is not running, first dispatch deploy dspace
+
+Then you can import from python api with action import data to dev-5.
+
 ## Maintain postgres
 ### Stop DB
 docker exec -it --user postgres <CONTAINER_ID> bash
