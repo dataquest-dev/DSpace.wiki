@@ -2,6 +2,7 @@
 If you want to import data to dev-5, first you need erased database. 
 Go to dspace-angular repo, click Actions, select Erase Database and dispatch the run.
 Note, this assumes running dspace on dev-5. If it is not running, first dispatch deploy dspace
+Also note that things take time. 2 or 3 minutes should suffice in each case...
 
 Then you can import from python api with action import data to dev-5.
 
