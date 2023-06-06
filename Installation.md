@@ -39,7 +39,23 @@ Obviously, it is possible to change parameters like -e for email, -m for email, 
 We recommend following [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
 However, they are quite long and extensive and some parts are not necessary. They also list several possible versions, so here is shortened list. Consult the original instructions, if anything is unclear.
 
--
+
+## Required software
+Make sure you know and are able to access installed/extracted software.
+
+- java JDK, [version 17.0.7](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
+- maven, [version 3.8.1](https://archive.apache.org/dist/maven/maven-3/3.8.1/binaries/)
+- ant, [version 1.10.13](https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.13-bin.zip)
+- postgres, [version 13.11](https://get.enterprisedb.com/postgresql/postgresql-13.11-1-windows-x64.exe)
+- solr, [version 8.11.2](https://dlcdn.apache.org/lucene/solr/8.11.2/solr-8.11.2.zip)
+- tomcat, [version 9.0.75](https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.75/bin/apache-tomcat-9.0.75.exe)
+- git
+- Node.js, [version 16.20.0](https://nodejs.org/download/release/v16.20.0/node-v16.20.0-x64.msi)
+- yarn, install after node with command `npm install --global yarn`
+
+## Installation
+
+
 
 
 # Nginx
