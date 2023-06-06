@@ -35,6 +35,13 @@ docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm
 
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
 
+## Running dspace without docker
+We recommend following [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
+However, they are quite long and extensive and some parts are not necessary. They also list several possible versions, so here is shortened list. Consult the original instructions, if anything is unclear.
+
+-
+
+
 # Nginx
 
 Setup that needs to be done in nginx:
