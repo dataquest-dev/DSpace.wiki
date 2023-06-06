@@ -51,7 +51,8 @@ Make sure you know and are able to access installed/extracted software.
 - tomcat, [version 9.0.75](https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.75/bin/apache-tomcat-9.0.75.exe)
 - git
 - Node.js, [version 16.20.0](https://nodejs.org/download/release/v16.20.0/node-v16.20.0-x64.msi)
-- yarn, install after node with command `npm install --global yarn`
+- yarn, install after node with command `npm install --global yarn` 
+  - We had issues, if user home folder contained accents (e.g. `C:/Users/Jonáš Kováčik`) so we recommend having home folder that does not contain any punctuation 
 
 ## Installation
 
