@@ -1,4 +1,39 @@
-Instructions for installing this flavor of dspace
+There are two ways to install dspace. First in is docker, which is
+easier and preferred. Second consists of downloading all necessary software, matching versions,
+configuring it, compiling, installing and running. 
+## Running dspace in docker
+All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
+
+In order to run docker in dspace, file with environment variables is necessary. 
+
+It should contain the following:
+
+```
+DSPACE_UI_IMAGE=dataquest/dspace-angular:dspace-7_x
+DSPACE_REST_IMAGE=dataquest/dspace:dspace-7_x
+DOCKER_OWNER=dataquest
+
+DSPACE_REST_HOST=exapmple.com
+REST_URL=http://anotherexample:12345/server
+UI_URL=http://example.com
+```
+
+Please modify last three variables to your desired values.
+
+Then run commands for starting docker (you can replace dspace-project-name with something suitable for your organisation):
+```
+docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
+docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
+```
+
+To add administrator and other users, use following commands, docker compose files and .env exactly the same as above.
+
+```
+docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
+docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm dspace-cli user --add -m user@test.edu -g givenname -s surname -l en -p user -o organization
+```
+
+Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
 
 # Nginx
 
