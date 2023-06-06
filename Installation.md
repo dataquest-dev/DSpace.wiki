@@ -20,7 +20,7 @@ UI_URL=http://example.com
 
 Please modify last three variables to your desired values.
 
-Then run commands for starting docker (you can replace dspace-project-name with something suitable for your organisation):
+Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for your organisation):
 ```
 docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
 docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
