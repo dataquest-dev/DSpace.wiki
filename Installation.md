@@ -55,6 +55,36 @@ Make sure you know and are able to access installed/extracted software.
 
 ## Installation
 
+- create database
+  - go to database installation folder
+  - `createuser --username=postgres --no-superuser --pwprompt dspace`
+  - `createdb --username=postgres --owner=dspace --encoding=UNICODE dspace`
+  - `psql --username=postgres -c "CREATE EXTENSION pgcrypto;" dspace`
+- download dspace sources (this repo)
+- edit configuration in `dspace/config/clarin-dspace.cfg` (and other configs)
+- use command `mvn clean install` in repo root
+- (go to `/dspace/target/dspace-installer`)
+- use command `ant fresh_install` in `<dspace-repo>/dspace/target/dspace-installer`
+- go to dspace installation folder (usually `C:/dspace` or `/dspace`)
+- use command `bin/dspace database migrate`
+- create admin `bin/dspace create-administrator`
+- copy everything from `webapps/*` to `<tomcat>\webapps`
+
+
+- download [frontend sources](https://github.com/dataquest-dev/dspace-angular)
+- use command `yarn install`
+
+## running dspace
+
+- make sure your database is running (it should be automatically)
+- go to frontend sources
+- use command `yarn start`
+- start solr by `solr start`
+- start tomcat by using `catalina run`
+
+
+
+
 
 
 
