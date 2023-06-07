@@ -12,6 +12,7 @@ It should contain the following:
 DSPACE_UI_IMAGE=dataquest/dspace-angular:dspace-7_x
 DSPACE_REST_IMAGE=dataquest/dspace:dspace-7_x
 DOCKER_OWNER=dataquest
+DSPACE_VER=dspace-7_x
 
 DSPACE_REST_HOST=exapmple.com
 REST_URL=http://anotherexample:12345/server
@@ -83,6 +84,20 @@ Make sure you know and are able to access installed/extracted software.
 - start solr by `solr start`
 - start tomcat by using `catalina run`
 
+## Notes
+.env file can contain the following additional variables, to configure S3
+```
+S3_STORAGE=1
+S3_ENABLED=true
+
+S3_RELATIVE_PATH=false
+S3_BUCKET=docker-dummy-bucket
+S3_SUBFOLDER=
+S3_ACCESS=myaccestoken
+S3_SECRET=mysecretpasswordtoken
+S3_REGION_NAME=us-east-1
+```
+This should be valid since version 7.5. First two must remain as is, in order to enable S3. The rest can (should) be modified.
 
 # Nginx
 
