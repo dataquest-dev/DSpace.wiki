@@ -67,7 +67,10 @@ Make sure you know and are able to access installed/extracted software.
 - use command `mvn clean install` in repo root
 - (go to `/dspace/target/dspace-installer`)
 - use command `ant fresh_install` in `<dspace-repo>/dspace/target/dspace-installer`
-- (go to dspace installation folder (usually `C:/dspace` or `/dspace`))
+  - above command creates dspace installation in new folder. By default it is `C:/dspace` or `/dspace`.
+  - locate it and make sure this command created it.
+  - from now on, we will refer to it as `<dspace-installation-folder>`
+- (go to dspace installation folder )
 - use command `bin/dspace database migrate` in `<dspace-installation-folder>`
 - create admin `bin/dspace create-administrator` in `<dspace-installation-folder>`
 - copy everything from `webapps/*` to `<tomcat>\webapps`
