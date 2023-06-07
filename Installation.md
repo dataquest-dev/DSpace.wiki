@@ -75,18 +75,13 @@ Make sure you know and are able to access installed/extracted software.
 - download [frontend sources](https://github.com/dataquest-dev/dspace-angular)
 - use command `yarn install`
 
-## running dspace
+## Running dspace
 
 - make sure your database is running (it should be automatically)
-- go to frontend sources
-- use command `yarn start`
+- (go to frontend sources)
+- use command `yarn start` in `<frontend-source>`
 - start solr by `solr start`
 - start tomcat by using `catalina run`
-
-
-
-
-
 
 
 # Nginx
