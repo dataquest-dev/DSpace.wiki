@@ -71,7 +71,7 @@ Make sure you know and are able to access installed/extracted software.
   - locate it and make sure this command created it.
   - from now on, we will refer to it as `<dspace-installation-folder>`
 - (go to dspace installation folder )
-- use command `bin/dspace database migrate` in `<dspace-installation-folder>`
+- use command `bin/dspace database migrate force` in `<dspace-installation-folder>`
 - create admin `bin/dspace create-administrator` in `<dspace-installation-folder>`
 - copy everything from `webapps/*` to `<tomcat>\webapps`
 
