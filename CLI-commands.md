@@ -14,11 +14,11 @@ If not specified otherwise, `dspace` means `[dspace-installation-folder]\bin\dsp
 https://wiki.lyrasis.org/display/DSDOC7x/Discovery#Discovery-DiscoverySolrIndexMaintenance
 
 **Remove index of items which removed from the DB:**
-dspace index-discovery -c
+`dspace index-discovery -c`
 
 **Update indexes:**
-dspace index-discovery
+`dspace index-discovery`
 
 # Create database dump
 `pg_dump --username "postgres" dspace > dspace-entities-[date].sql`
-Without --username it will take windows user and then it throws access denied error.
+Without --username it will take logged in user and then it can throw access denied error.
