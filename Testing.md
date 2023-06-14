@@ -16,8 +16,8 @@ Database migrations are in following folder (and subfolders) `dspace-api/src/mai
 
 # Delete and create database
 
-1. Drop database in pgAdmin4
-2. In PostgreSQL\13\bin: createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
-3. Create extension pgcrypto
-4. In [dspace]/bin/ dspace database migrate
-5. Create new admin: [dspace]/bin/dspace create-administrator
+1. Drop database in pgAdmin or use command `dropdb --username=postgres dspace` (with appropriate username)
+2. In PostgreSQL\13\bin: `createdb --username=postgres --owner=dspace --encoding=UNICODE dspace`
+3. Create extension pgcrypto `psql -U postgres -d dspace -c "CREATE EXTENSION pgcrypto"`
+4. In [dspace]/bin/ `dspace database migrate`
+5. Create new admin: `dspace create-administrator`
