@@ -8,7 +8,7 @@ In service `dspacedb` there is environment variable `LOADSQL` that loads SQL scr
 It is possible to change it by uploading it into [this release](https://github.com/dataquest-dev/DSpace/releases/tag/data).
 
 It was necessary to change entrypoint into service dspace, in order to create new metadata fields (added `force` after `dspace database migrate`).
-Let's hope this will never cause an issue again
+
 
 # Test database migrations
 
