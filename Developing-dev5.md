@@ -47,7 +47,7 @@ jobs:
 </pre>
 
 All bold **xxx** must be replaced by one number (REST_URL, UI_URL, INSTANCE, ./start.sh dspace-XXX). Tested only with the same number, so for example 2.
-Then nginx on dev-5.pc must be modified. Currently just ports 80, 82, 85, 86 are prepared. In default config (`/etc/nginx/sites-enabled/default`)
+Then nginx on dev-5.pc must be modified. Currently just ports 82, 85, 86 are prepared. In default config (`/etc/nginx/sites-enabled/default`)
 
 Also `erase_db.yml` action must be modified, namely INSTANCE in the beginning and branch ref in the request to issue redeploy at the end.
 
