@@ -1,3 +1,19 @@
+## Multiple instances running on [dev-5.pc](http://dev-5.pc/)
+
+There are several active instances on dev-5, each on its own port, built from its own branch:
+
+| branch | version | customer | port | link | link-comm | note |
+|---|---|---|---|---|---|---|
+| dtq-dev | 7.2  |  --- | 82  | http://dev-5.pc:82/login  | http://dev-5.pc:82/community-list | --- |
+| dtq-dev-7.5 | 7.5  | Praha?  | 85  | http://dev-5.pc:85/login  | http://dev-5.pc:85/community-list | uses dtq S3 on Amazon |
+| cutomer/TUL | 7.5  | TU Liberec  | 86  |  http://dev-5.pc:86/login | http://dev-5.pc:86/community-list | --- |
+
+Last digit of port also signifies container numbers (e.g. `dspacedb2` or `dspace-angular5`).
+
+When creating new deployment, `deploy.yml` must be modified.
+
+
+
 ## Importing data to dev-5
 If you want to import data to dev-5, first you need erased database. 
 Go to dspace-angular repo, click Actions, select Erase Database and dispatch the run.
