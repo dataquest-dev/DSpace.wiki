@@ -10,8 +10,75 @@ There are several active instances on dev-5, each on its own port, built from it
 
 Last digit of port also signifies container numbers (e.g. `dspacedb2` or `dspace-angular5`).
 
-When creating new deployment, `deploy.yml` must be modified.
+### Creating new deployment
+When creating new deployment, `deploy.yml` in angular repo must be modified.
+<pre>
+name: Deploy DSpace
 
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: dspace-dep-1
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          submodules: false
+      - name: deploy
+        run: |
+          cd $GITHUB_WORKSPACE/build-scripts/run/
+          pwd
+
+          touch .env.dev-5 || true
+          echo DSPACE_REST_HOST=dev-5.pc > .env.dev-5
+          echo REST_URL=http://dev-5.pc:808<b>xxx</b>/server >> .env.dev-5
+          echo UI_URL=http://dev-5.pc:8<b>xxx</b> >> .env.dev-5
+          echo DSPACE_REST_IMAGE=dataquest/dspace:dspace-7_x >> .env.dev-5
+          echo DOCKER_OWNER=dataquest >> .env.dev-5
+          ## echo NODE_ENV="development" >> .env.dev-5
+          echo DSPACE_UI_IMAGE="dataquest/dspace-angular:dspace-7_x" >> .env.dev-5
+          echo INSTANCE=<b>xxx</b> >> .env.dev-5
+          echo DSPACE_VER="dspace-7_x" >> .env.dev-5
+
+          export ENVFILE=$(pwd)/.env.dev-5
+          ./start.sh dspace-<b>xxx</b>
+
+</pre>
+
+All bold **xxx** must be replaced by one number (REST_URL, UI_URL, INSTANCE, ./start.sh dspace-XXX). Tested only with the same number, so for example 2.
+Then nginx on dev-5.pc must be modified. Currently just ports 80, 82, 85, 86 are prepared. In default config (`/etc/nginx/sites-enabled/default`)
+
+Also `erase_db.yml` action must be modified, namely INSTANCE in the beginning and branch ref in the request to issue redeploy at the end.
+
+<pre> 
+name: Erase database
+
+on:
+  workflow_dispatch:
+
+jobs:
+  restart_db:
+    env: 
+      <b>INSTANCE: 2</b>
+    runs-on: dspace-dep-1
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          submodules: false
+      - name: stop and remove containers
+        run: |
+          docker stop dspacedb$INSTANCE dspace$INSTANCE dspace-angular$INSTANCE
+          docker rm dspacedb$INSTANCE dspace$INSTANCE dspace-angular$INSTANCE
+      - name: remove volumes
+        if: '!cancelled()'
+        run: |
+          docker volume rm dspace-${{env.INSTANCE}}_pgdata dspace-${{env.INSTANCE}}_assetstore
+      - name: redeploy
+        if: '!cancelled()'
+        run: |
+          curl -H "Accept: application/vnd.github.everest-preview+json" -H "Authorization: token ${{ secrets.DEPLOY_DEV5_GH_ACTION_DISPATCH }}" --request POST https://api.github.com/repos/dataquest-dev/dspace-angular/actions/workflows/deploy.yml/dispatches --data "{\"ref\":\"refs/heads/<b>name-of-the-branch-e-g-dtq-dev</b>\"}"
+</pre>
 
 
 ## Importing data to dev-5
