@@ -74,12 +74,31 @@ jobs:
         if: '!cancelled()'
         run: |
           docker volume rm dspace-${{env.INSTANCE}}_pgdata dspace-${{env.INSTANCE}}_assetstore
+
       - name: redeploy
         if: '!cancelled()'
         run: |
-          curl -H "Accept: application/vnd.github.everest-preview+json" -H "Authorization: token ${{ secrets.DEPLOY_DEV5_GH_ACTION_DISPATCH }}" --request POST https://api.github.com/repos/dataquest-dev/dspace-angular/actions/workflows/deploy.yml/dispatches --data "{\"ref\":\"refs/heads/<b>name-of-the-branch-e-g-dtq-dev</b>\"}"
+          curl -H "Accept: application/vnd.github.everest-preview+json" \
+          -H "Authorization: token ${{ secrets.DEPLOY_DEV5_GH_ACTION_DISPATCH }}" \
+          --request POST \
+          https://api.github.com/repos/dataquest-dev/\
+          dspace-angular/actions/workflows/deploy.yml/dispatches \
+          --data "{\"ref\":\"refs/<b>name-of-the-branch-e-g-dtq-dev</b>\"}"
 </pre>
 
+Docker images action, currently in file `docker.yml` must be updated. Branch should be modified accordingly, both in frontend and backend, just like in previous file
+
+```
+- name: redeploy
+        if: '!cancelled()'
+        run: |
+          curl -H "Accept: application/vnd.github.everest-preview+json" \
+          -H "Authorization: token ${{ secrets.DEPLOY_DEV5_GH_ACTION_DISPATCH }}" \
+          --request POST \
+          https://api.github.com/repos/dataquest-dev/\
+          dspace-angular/actions/workflows/deploy.yml/dispatches \
+          --data "{\"ref\":\"refs/your-branch-name\"}"
+```
 
 ## Importing data to dev-5
 If you want to import data to dev-5, first you need erased database. 
