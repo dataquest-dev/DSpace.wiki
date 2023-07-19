@@ -104,10 +104,37 @@ This should be valid since version 7.5. First two must remain as is, in order to
 
 # Nginx
 
-Setup that needs to be done in nginx:
+Whole server block should look like this:
+
+```nginx
+
+server {
+        listen 80;
+        server_name dspace.url;
+        location / {
+            proxy_pass http://localhost:4000;
+        }
+        location /server/ {
+            proxy_set_header Host $http_host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+            proxy_pass http://localhost:8080;
+        }
+}
+
+```
+
+This assumes the following:
+- Dspace is run in docker
+- backend runs on port 8080
+- frontend runs on port 4000
+- settings in .env or config state following addresses:
+  - DSPACE_UI_URL: dspace.url/
+  - DSPACE_REST_URL: dspace.url/server/
 
 ## CMDI data for machines
-Returning just cmdi metadata must be ensured. 
+Returning just cmdi metadata must be ensured in clarin installations Add this to `location /` block from above. 
 
 ```nginx
 
