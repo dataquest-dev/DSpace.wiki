@@ -19,6 +19,9 @@ https://wiki.lyrasis.org/display/DSDOC7x/Discovery#Discovery-DiscoverySolrIndexM
 **Update indexes:**
 `dspace index-discovery`
 
+**Index files content:**
+`dspace filter-media`
+
 # Create database dump
 `pg_dump --username "postgres" dspace > dspace-entities-[date].sql`
 Without --username it will take logged in user and then it can throw access denied error.
