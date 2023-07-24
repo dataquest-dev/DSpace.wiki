@@ -21,6 +21,7 @@ https://wiki.lyrasis.org/display/DSDOC7x/Discovery#Discovery-DiscoverySolrIndexM
 
 **Index files content:**
 `dspace filter-media`
+https://wiki.lyrasis.org/display/DSDOC7x/Mediafilters+for+Transforming+DSpace+Content#MediafiltersforTransformingDSpaceContent-Executing(viaCommandLine)
 
 # Create database dump
 `pg_dump --username "postgres" dspace > dspace-entities-[date].sql`
