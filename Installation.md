@@ -49,7 +49,7 @@ Make sure you know and are able to access installed/extracted software.
 - ant, [version 1.10.13](https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.13-bin.zip)
 - postgres, [version 13.11](https://get.enterprisedb.com/postgresql/postgresql-13.11-1-windows-x64.exe)
 - solr, [version 8.11.2](https://dlcdn.apache.org/lucene/solr/8.11.2/solr-8.11.2.zip)
-- tomcat, [version 9.0.75](https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.75/bin/apache-tomcat-9.0.75.exe)
+- tomcat, [version 9.0.75](https://dlcdn.apache.org/tomcat/tomcat-9/)
 - git
 - Node.js, [version 16.20.0](https://nodejs.org/download/release/v16.20.0/node-v16.20.0-x64.msi)
 - yarn, install after node with command `npm install --global yarn` 
