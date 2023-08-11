@@ -4,7 +4,7 @@ configuring it, compiling, installing and running.
 ## Running dspace in docker
 All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
 
-In order to run docker in dspace, file with environment variables is necessary. 
+In order to run docker in dspace, `.env` file with environment variables is necessary. 
 
 It should contain the following:
 
@@ -35,6 +35,8 @@ docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm
 ```
 
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
+
+In folder with docker compose files (`docker` file in the above) it is also possible to have config.prod.yml file for frontend and local.cfg for backend.
 
 ## Running dspace without docker
 We recommend following [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
