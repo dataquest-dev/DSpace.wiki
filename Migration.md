@@ -1,1 +1,1 @@
-Migration info is in [dspace-python-api repository](https://github.com/dataquest-dev/dspace-python-api/wiki/DSpace-migration)
+Migration info is on [first page](https://github.com/dataquest-dev/DSpace/wiki#about-the-composition-of-this-project) and python repository linked there.
