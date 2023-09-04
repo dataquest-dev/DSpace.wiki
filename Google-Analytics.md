@@ -34,7 +34,7 @@ In file clarin-dspace.cfg we need config 5 properties:
 2. Property google.analytics.key
 	
 	We can get value of property from field MEASUREMENT ID
-	Example: google.analytics.key=G-XBPM0QDLR3
+	Example: google.analytics.key=*redacted*
 
 	
 3. Property google.analytics.cron
@@ -51,4 +51,4 @@ In file clarin-dspace.cfg we need config 5 properties:
 5. Property google.analytics.api-secret
 
     Defines a Measurement Protocol API Secret to be used to track interactions which occur outside of the user's browser. We can get value of property from Secret value
-    Example: google.analytics.api-secret =kDQ62rnZT4yBk4p-jaq1eA
+    Example: google.analytics.api-secret *redacted*
