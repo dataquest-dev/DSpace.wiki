@@ -13,6 +13,7 @@ DSPACE_UI_IMAGE=dataquest/dspace-angular:dspace-7_x
 DSPACE_REST_IMAGE=dataquest/dspace:dspace-7_x
 DOCKER_OWNER=dataquest
 DSPACE_VER=dspace-7_x
+INSTANCE=0
 
 DSPACE_REST_HOST=exapmple.com
 REST_URL=http://anotherexample:12345/server
