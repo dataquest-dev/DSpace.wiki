@@ -4,7 +4,7 @@ configuring it, compiling, installing and running.
 ## Running dspace in docker
 All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
 
-In order to run docker in dspace, `.env` file with environment variables is necessary. 
+In order to run dspace in docker, `.env` file with environment variables is necessary. 
 
 It should contain the following:
 
