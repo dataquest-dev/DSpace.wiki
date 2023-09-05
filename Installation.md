@@ -15,12 +15,12 @@ DOCKER_OWNER=dataquest
 DSPACE_VER=dspace-7_x
 INSTANCE=0
 
-DSPACE_REST_HOST=exapmple.com
-REST_URL=http://anotherexample:12345/server
-UI_URL=http://example.com
+DSPACE_REST_HOST=localhost
+REST_URL=http://localhost:8080/server
+UI_URL=http://localhost:4000
 ```
 
-Please modify last three variables to your desired values.
+Please modify last three variables to your desired values or keep them to run locally.
 
 Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for your organisation):
 ```
