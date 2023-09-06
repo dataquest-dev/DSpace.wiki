@@ -5,7 +5,7 @@ Welcome to the DSpace wiki!
 Contents:
 - [Users](#Users)
 - [Developers](#Developers)
-- [Installing](#Installing)
+- [[Installation]]
 - [List of guides](#list-of-guides)
 
 # Users
@@ -14,8 +14,6 @@ If you are interested in using dspace, check out [the part of wiki for users](wi
 # Developers
 Check out [[Developing frontend]] and [[Developing-backend]] and [[Developing dev-5]]
 
-# Installing
-See [[Installation]]
 
 # About the composition of this project
 Dspace consists of several parts. First of all it is
