@@ -5,11 +5,10 @@ There are several active instances on dev-5, each on its own port, built from it
 
 
 
-| branch | version | customer | port | link | link-comm | note |
-|---|---|---|---|---|---|---|
-| ~dtq-dev~ | ~7.2~ | --- | ~82~ | ~http://dev-5.pc:82/home~ | ~http://dev-5.pc:82/community-list~ | too old, not deployed anymore |
-| ~dtq-dev-7.5~ | ~7.5~ | ~Praha?~ | ~85~ | ~http://dev-5.pc:85/home~ | ~http://dev-5.pc:85/community-list~ | uses dtq S3 on Amazon |
-| customer/TUL | 7.5 | TU Liberec | 86  |  http://dev-5.pc:86/home | http://dev-5.pc:86/community-list |
+| branch | version | customer | port | link | link-comm | note | tag |
+|---|---|---|---|---|---|---|---|
+| dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home | http://dev-5.pc:85/community-list | uses dtq S3 on Amazon | dspace-7_x |
+| customer/TUL | 7.5 | TU Liberec | 86  |  http://dev-5.pc:86/home | http://dev-5.pc:86/community-list | customer-TUL |
 
 
 Last digit of port also signifies container numbers (e.g. `dspacedb2` or `dspace-angular5`).
