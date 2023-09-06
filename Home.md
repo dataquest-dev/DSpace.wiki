@@ -6,7 +6,7 @@ Contents:
 - [Users](#Users)
 - [Developers](#Developers)
 - [[Installation]]
-- [List of guides](#list-of-guides)
+- [List of guides](#about-the-composition-of-this-project)
 
 # Users
 If you are interested in using dspace, check out [the part of wiki for users](wiki/For-Users).
