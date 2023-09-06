@@ -6,23 +6,57 @@ All necessary files are in frontend repository, so first, checkout [the reposito
 
 In order to run dspace in docker, `.env` file with environment variables is necessary. 
 
-It should contain the following:
+There are two basic scenarions, that require slightly different configuration. 
+### Localhost
+
+When running on localhost, frontend MUST run in development mode. .env file example is here:
 
 ```
-DSPACE_UI_IMAGE=dataquest/dspace-angular:dspace-7_x
-DSPACE_REST_IMAGE=dataquest/dspace:dspace-7_x
-DOCKER_OWNER=dataquest
-DSPACE_VER=dspace-7_x
 INSTANCE=0
+DSPACE_HOST=localhost
+DSPACE_VER=dspace-7_x
+DSPACE_SSL=false
 
-DSPACE_REST_HOST=localhost
-REST_URL=http://localhost:8080/server
-UI_URL=http://localhost:4000
+FE_CMD=yarn start:dev
+
+#please do not edit following variables, unless you know what you are doing
+DOCKER_OWNER=dataquest
+DSPACE_UI_IMAGE=${DOCKER_OWNER}/dspace-angular:$DSPACE_VER
+DSPACE_REST_IMAGE=${DOCKER_OWNER}/dspace:$DSPACE_VER
+DSPACE_REST_PORT=808$INSTANCE
+REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}/server 
+UI_URL=http://${DSPACE_HOST}:400$INSTANCE
 ```
 
-Please modify last three variables to your desired values or keep them to run locally.
+### Public
 
-Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for your organisation):
+Example of .env in frontend:
+```
+INSTANCE=0
+DSPACE_HOST=example.com
+DSPACE_VER=dspace-7_x
+DSPACE_SSL=true
+
+# If you want to run front-end in development mode, uncomment next line
+# FE_CMD=yarn start:dev
+# NOTE!: line above is NECESSARY for localhost.
+
+#please do not edit following variables, unless you know what you are doing
+DOCKER_OWNER=dataquest
+DSPACE_UI_IMAGE=${DOCKER_OWNER}/dspace-angular:$DSPACE_VER
+DSPACE_REST_IMAGE=${DOCKER_OWNER}/dspace:$DSPACE_VER
+DSPACE_REST_PORT=8$INSTANCE
+REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}/server 
+UI_URL=http://${DSPACE_HOST}:400$INSTANCE
+
+```
+
+It is possible you will need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out $INSTANCE part and just use port number.
+
+In both versions, it is possible to modify first section of values. Instance is arbitrary number, but enables several dspace instances to run on the same machine. Be sure to use different project names (`-p` parameter for docker compose)! Also be sure to check if your machine has sufficient resources (CPU, RAM) for that. 
+
+
+Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for you):
 ```
 docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
 docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
