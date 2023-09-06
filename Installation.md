@@ -1,4 +1,4 @@
-There are two ways to install dspace. First in is docker, which is
+There are two ways to install dspace. First is in docker, which is
 easier and preferred. Second consists of downloading all necessary software, matching versions,
 configuring it, compiling, installing and running. 
 ## Running dspace in docker
