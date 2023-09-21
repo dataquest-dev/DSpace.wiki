@@ -113,6 +113,7 @@ Make sure you know and are able to access installed/extracted software.
 - use command `bin/dspace database migrate force` in `<dspace-installation-folder>`
 - create admin `bin/dspace create-administrator` in `<dspace-installation-folder>`
 - copy everything from `webapps/*` to `<tomcat>\webapps`
+- copy solr cores `cp -R [dspace]/solr/* [solr]/server/solr/configsets`
 
 
 - download [frontend sources](https://github.com/dataquest-dev/dspace-angular)
