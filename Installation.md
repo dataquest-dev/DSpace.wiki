@@ -178,9 +178,7 @@ This assumes the following:
   - DSPACE_UI_URL: dspace.url
   - DSPACE_REST_URL: dspace.url/server/
 
-Of course, if some ports are different, change them in cofiguration. The settings in .env or config files
-should point to Nginx block (I know this is not technically correct, but I want to signify that the urls do
-NOT point to ports on which services are started like 4000 and 8080).
+Of course, if some ports are different, change them in cofiguration. 
 
 ## CMDI data for machines
 Returning just cmdi metadata must be ensured in clarin installations Add this to `location /` block from above. 
