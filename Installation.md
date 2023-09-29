@@ -3,6 +3,7 @@ easier and preferred. Second consists of downloading all necessary software, mat
 configuring it, compiling, installing and running. 
 ## Running dspace in docker
 Docker compose v2 is required. On Linux it does not always come default, so if necessary, install it with [official guide](https://docs.docker.com/compose/install/linux/).
+
 All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
 
 In order to run dspace in docker, `.env` file with environment variables is necessary. 
