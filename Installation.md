@@ -9,6 +9,9 @@ All necessary files are in frontend repository, so first, checkout [the reposito
 In order to run dspace in docker, `.env` file with environment variables is necessary. 
 
 There are two basic scenarions, that require slightly different configuration. 
+
+After docker containers are started, don't forget to set up Nginx as specified below, in order to be able to access DSpace from remote hosts.
+
 ### Localhost
 
 When running on localhost, frontend MUST run in development mode. .env file example is here:
