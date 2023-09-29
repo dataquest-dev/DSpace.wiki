@@ -10,7 +10,7 @@ In order to run dspace in docker, `.env` file with environment variables is nece
 
 There are two basic scenarions, that require slightly different configuration. 
 
-After docker containers are started, don't forget to set up Nginx as specified below, in order to be able to access DSpace from remote hosts.
+After docker containers are started, don't forget to set up [[Nginx]] as specified below, in order to be able to access DSpace from remote hosts.
 
 ### Localhost
 
