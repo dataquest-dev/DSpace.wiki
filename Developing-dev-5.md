@@ -121,6 +121,8 @@ in `const.py` and run in Docker like usual.
 ### Connect to DB
 sudo docker exec -it <CONTAINER_NAME> bash
 
+
+
 psql -U dspace -p 543<INSTANCE>
 ### Stop DB
 docker exec -it --user postgres <CONTAINER_ID> bash
