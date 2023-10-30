@@ -7,8 +7,10 @@ There are several active instances on dev-5, each on its own port, built from it
 
 | branch | version | customer | port | link | note | tag | $INSTANCE |
 |---|---|---|---|---|---|---|---|
-| dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home | uses dtq S3 on Amazon | dspace-7_x | 5 |
+| dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home |  | dspace-7_x | 5 |
 | customer/TUL | 7.5 | TU Liberec | 86  |  http://dev-5.pc:86/home | | customer-TUL | 6 |
+<!-- | dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home | uses dtq S3 on Amazon | dspace-7_x | 5 |  -->
+
 
 
 Last digit of port also signifies container numbers (e.g. `dspacedb2` or `dspace-angular5`).
