@@ -11,7 +11,7 @@ When deployed at customer, it is usally 0)
 In order to connect to database, follow these steps:
 
 0. If run in docker, first exec into it like so: `sudo docker exec -it dspacedb$INSTANCE /bin/bash`
-1. Then login to postgres with user dspace like so: `psql -U dspace`
+1. Then login to postgres with user dspace like so: `psql -U dspace -p 543$INSTANCE`
    (You might need to locate psql. It can be placed in postgres installation folder or in its subfolder `/bin` ) 
 	- As shell suggests, type help for help.
 2. Misc useful commands:
