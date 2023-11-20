@@ -21,5 +21,5 @@ InteliJ autogenerate import as `import {something} from ..` but DSpace has impor
 ![image](https://user-images.githubusercontent.com/90026355/191485196-888323db-33b6-4c85-967e-0dc1a9cac6e6.png)
 
 # Translation messages handling (en.json5)
-`-https://wiki.lyrasis.org/pages/viewpage.action?pageId=117735441#DSpace7TranslationInternationalization(i18n)Localization(l10n)-Syncingexistingtranslationswithchangestoen.json5`
+https://wiki.lyrasis.org/pages/viewpage.action?pageId=117735441#DSpace7TranslationInternationalization(i18n)Localization(l10n)-Syncingexistingtranslationswithchangestoen.json5
 
