@@ -137,7 +137,7 @@ docker exec -it <CONTAINER_ID> psql -U dspace -d postgres -c "DROP DATABASE dspa
 ### Connect to the dspace database
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace bash
 ### Select from dspace database
-docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "SELECT * FROM handle"
+docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "SELECT * FROM handle" -p <PORT>
 ### Restart sequence (start counting from 1)
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "ALTER SEQUENCE <SEQUENCE_NAME> RESTART WITH 1;"
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "UPDATE <TABLE_NAME> SET <ID_COLUMN>=nextval('<SEQUENCE_NAME>');"
