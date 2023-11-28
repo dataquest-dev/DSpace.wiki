@@ -60,7 +60,7 @@ It is possible you will need to change DSPACE_REST_PORT to something else, e.g.4
 
 In both versions, it is possible to modify first section of values. Instance is arbitrary number, but enables several dspace instances to run on the same machine. Be sure to use different project names (`-p` parameter for docker compose)! Also be sure to check if your machine has sufficient resources (CPU, RAM) for that. 
 
-DSPACE_VER refers to image tag, most are in this list: [[Developing-dev-5]]
+DSPACE_VER refers to image tag, most are in this list: [[Developing-dev-5#multiple-instances-running-on-dev-5pc]]
 
 
 Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for you):
