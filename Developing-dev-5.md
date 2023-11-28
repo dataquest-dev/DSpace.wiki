@@ -7,8 +7,10 @@ There are several active instances on dev-5, each on its own port, built from it
 
 | branch | version | customer | port | link | note | tag | $INSTANCE |
 |---|---|---|---|---|---|---|---|
+| ?? | 7.5 | ?? | 82  |  http://dev-5.pc:82/home | | ?? | 2 |
 | dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home |  | dspace-7_x | 5 |
 | customer/TUL | 7.5 | TU Liberec | 86  |  http://dev-5.pc:86/home | | customer-TUL | 6 |
+| ?? | 7.5 | ?? | 88  |  http://dev-5.pc:88/home | | ?? | 8 |
 <!-- | dtq-dev | 7.5 | Praha? | 85 | http://dev-5.pc:85/home | uses dtq S3 on Amazon | dspace-7_x | 5 |  -->
 
 
