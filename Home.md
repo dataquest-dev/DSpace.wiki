@@ -39,7 +39,7 @@ This list is basically a filtered version of https://wiki.lyrasis.org/display/DS
  
 All commands are used as first argument of ./dspace script, e.g. ./dspace checker
  
-## good candidates:
+## Good candidates:
 - [checker](https://wiki.lyrasis.org/display/DSDOC7x/Validating+CheckSums+of+Bitstreams): Run the checksum checker
 - [cleanup](https://wiki.lyrasis.org/display/DSDOC7x/Storage+Layer): Remove deleted bitstreams from the assetstore
 - create-administrator: Create a DSpace administrator account (see [Installing DSpace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace))
@@ -66,7 +66,7 @@ process-cleaner: Delete old Processes from the system
 - [validate-date](https://wiki.lyrasis.org/display/DSDOC7x/Development+Tools+Provided+by+DSpace):  Test date-time format rules
 - [version](https://wiki.lyrasis.org/display/DSDOC7x/Troubleshooting+Information): Show DSpace version and other troubleshooting information
 
-## can be used but not relevant for us:
+## Can be used but not relevant for us:
 - classpath: Calculate and display the DSpace classpath
 - [index-authority](https://wiki.duraspace.org/display/DSDOC6x/ORCID+Integration#ORCIDIntegration-Importingexistingauthors&keepingtheindexuptodate): import authorities and keep SOLR authority index up to date
 - [sub-daily](https://wiki.lyrasis.org/display/DSDOC7x/Email+Subscriptions): Send daily subscription notices
