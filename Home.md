@@ -37,7 +37,7 @@ However, short instructions for import follow:
 
 This list is basically a filtered version of https://wiki.lyrasis.org/display/DSDOC7x/Command+Line+Operations#CommandLineOperations-Generaluse
  
-All commands are used as first argument of ./dspace script, e.g. ./dspace checker
+All commands are used as first argument of `./dspace` script, e.g. `./dspace checker`
  
 ## Good candidates:
 - [checker](https://wiki.lyrasis.org/display/DSDOC7x/Validating+CheckSums+of+Bitstreams): Run the checksum checker
