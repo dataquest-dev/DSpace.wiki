@@ -125,27 +125,27 @@ Note: If the service wants to catch the protected constructor of object, it mast
 # Configure big file limit
 1. Update `spring.servlet.multipart.max-file-size` and `spring.servlet.multipart.max-request-size` props to your max upload file limit size in the `clarin-dspace.cfg` 
 2. Update `submission-forms.xml` - the Big file input field must be set up
-`
+```
 <row>
-                <field>
-                    <dc-schema>local</dc-schema>
-                    <dc-element>bitstream</dc-element>
-                    <dc-qualifier>redirectToURL</dc-qualifier>
-                    <repeatable>false</repeatable>
-                    <label>Big file URL</label>
-                    <input-type>onebox</input-type>
-                    <hint>
-                        The actual maximum upload size of the file is 4GB. To upload the file bigger than maximum
-                        upload size type the URL of that big file. Admin must know URL to that bitstream file.
-                        Then click on the 'Save' button and the file will start to upload. The file will be loaded
-                        from the '/temp' folder of the server. Example: /tomcat/temp/bitstream.png
-                    </hint>
-                    <required></required>
-                    <acl>
-                        policy=deny,action=read,grantee-type=user,grantee-id=*
-                    </acl>
-                </field>
-            </row>
-`
+    <field>
+        <dc-schema>local</dc-schema>
+        <dc-element>bitstream</dc-element>
+        <dc-qualifier>redirectToURL</dc-qualifier>
+        <repeatable>false</repeatable>
+        <label>Big file URL</label>
+        <input-type>onebox</input-type>
+        <hint>
+            The actual maximum upload size of the file is 4GB. To upload the file bigger than maximum
+            upload size type the URL of that big file. Admin must know URL to that bitstream file.
+            Then click on the 'Save' button and the file will start to upload. The file will be loaded
+            from the '/temp' folder of the server. Example: /tomcat/temp/bitstream.png
+        </hint>
+        <required></required>
+        <acl>
+            policy=deny,action=read,grantee-type=user,grantee-id=*
+        </acl>
+    </field>
+</row>
+```
 3. Do not forget about nginx and tomcat restrictions
 4. Try to upload big file following this steps: https://github.com/dataquest-dev/DSpace/wiki/For-users#uploading--files-which-are-bigger-than-maximum-upload-size
