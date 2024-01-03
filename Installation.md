@@ -54,6 +54,10 @@ DSPACE_REST_PORT=8$INSTANCE
 REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}/server 
 UI_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}
 
+# If you want to set up JAVA_OPTS
+# Server memory limit (4GB)
+# JAVA_OPTS=-Xmx4g
+
 ```
 
 It is possible you will need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out $INSTANCE part and just use port number.
