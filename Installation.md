@@ -58,6 +58,10 @@ UI_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}
 # Server memory limit (4GB)
 # JAVA_OPTS=-Xmx4g
 
+### Avoiding of deleting volumes
+The main rule is just to be careful, but Docker doesn't simply allow you to remove the volume from the another disk because of `Error response from daemon: remove test: Unable to remove a directory outside of the local volume root /var/lib/docker: /disks/big/volumes/test/_data`, so good practice could be to have volume in another disk.
+
+
 ```
 
 It is possible you will need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out $INSTANCE part and just use port number.
