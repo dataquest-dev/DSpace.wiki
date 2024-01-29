@@ -57,11 +57,6 @@ UI_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}
 # If you want to set up JAVA_OPTS
 # Server memory limit (4GB)
 # JAVA_OPTS=-Xmx4g
-
-### Avoiding of deleting volumes
-The main rule is just to be careful, but Docker doesn't simply allow you to remove the volume from the another disk because of `Error response from daemon: remove test: Unable to remove a directory outside of the local volume root /var/lib/docker: /disks/big/volumes/test/_data`, so good practice could be to have volume in another disk.
-
-
 ```
 
 It is possible you will need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out $INSTANCE part and just use port number.
@@ -87,6 +82,9 @@ docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
 
 In folder with docker compose files (`docker` file in the above) it is also possible to have config.prod.yml file for frontend and local.cfg for backend.
+
+### Avoiding of deleting volumes
+The main rule is just to be careful, but Docker doesn't simply allow you to remove the volume from the another disk because of `Error response from daemon: remove test: Unable to remove a directory outside of the local volume root /var/lib/docker: /disks/big/volumes/test/_data`, so good practice could be to have volume in another disk.
 
 ## Running dspace without docker
 There are [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
