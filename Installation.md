@@ -83,8 +83,9 @@ Obviously, it is possible to change parameters like -e for email, -m for email, 
 
 In folder with docker compose files (`docker` file in the above) it is also possible to have config.prod.yml file for frontend and local.cfg for backend.
 
-### Avoiding of deleting volumes
-The main rule is just to be careful, but Docker doesn't simply allow you to remove the volume from the another disk because of `Error response from daemon: remove test: Unable to remove a directory outside of the local volume root /var/lib/docker: /disks/big/volumes/test/_data`, so good practice could be to have volume in another disk.
+### Avoiding deleting volumes
+The main rule is just to be careful. 
+When volume is mounted on another disk, Docker doesn't allow removal of volume. Instead, error is displayed: `Error response from daemon: remove <volume-name>: Unable to remove a directory outside of the local volume root /var/lib/docker: /<path-to-docker-storage>/volumes/test/_data`. It is possible to use this fact to add another layer of protection of volumes by placing them on another disk (which is sometimes necessary in any case, due to data size). It can be done simply by sym link `/var/lib/docker/volumes` to specified place on another disk. But be sure to test it before relying on it.
 
 ## Running dspace without docker
 There are [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
