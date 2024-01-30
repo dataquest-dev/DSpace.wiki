@@ -93,6 +93,6 @@ Running test time:
 
 Steps:
 1. Edit Configurations
-2. + JUnit
+2. Add -> choose JUnit
 3. Run params: `-ea -Ddspace.dir=C:/dspace-be/dspace-server-webapp/target/testing/dspace/ -Dsolr.install.dir=.`
 4. Shorten command line: `JAR manifest`
