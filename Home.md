@@ -96,3 +96,6 @@ Steps:
 2. Add -> choose JUnit
 3. Run params: `-ea -Ddspace.dir=[dspace-source]/dspace-server-webapp/target/testing/dspace/ -Dsolr.install.dir=.`
 4. Option: Shorten command line: `JAR manifest`
+
+Screenshot:
+![image](https://github.com/dataquest-dev/DSpace/assets/90026355/d7dd5f9a-8050-492e-a672-681459a06d1d)
