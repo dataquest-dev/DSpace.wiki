@@ -85,3 +85,14 @@ process-cleaner: Delete old Processes from the system
 - [doi-organiser](https://wiki.lyrasis.org/display/DSDOC7x/DOI+Digital+Object+Identifier#DOIDigitalObjectIdentifier-CommandLineInterface): Transmit information about DOIs to the registration agency.
 - [packager](https://wiki.lyrasis.org/display/DSDOC7x/Importing+and+Exporting+Content+via+Packages): Execute a packager
  
+# How to run test using InteliJ
+Why to do that:
+Running test time:
+- Using cmd: 90s
+- InteliJ: 40s
+
+Steps:
+1. Edit Configurations
+2. + JUnit
+3. Run params: `-ea -Ddspace.dir=C:/dspace-be/dspace-server-webapp/target/testing/dspace/ -Dsolr.install.dir=.`
+4. Shorten command line: `JAR manifest`
