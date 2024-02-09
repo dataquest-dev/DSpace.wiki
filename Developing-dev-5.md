@@ -143,6 +143,8 @@ docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "SELECT * FROM handle
 ### Restart sequence (start counting from 1)
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "ALTER SEQUENCE <SEQUENCE_NAME> RESTART WITH 1;"
 docker exec -it <CONTAINER_ID> psql -U dspace -d dspace -c "UPDATE <TABLE_NAME> SET <ID_COLUMN>=nextval('<SEQUENCE_NAME>');"
+### Generate dump
+sudo docker exec dspacedb8 pg_dump -U dspace -p 5438 -d dspace > dspace_dump_9.2._imported.sql
 ### Connect to debug directly on dev-5
 It is possible to allow debug connection to dev-5. 
 It is necessary to issue command 
