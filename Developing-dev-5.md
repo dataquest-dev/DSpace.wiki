@@ -1,4 +1,4 @@
-## Multiple instances running on [dev-5.pc](http://dev-5.pc/)
+## Multiple instances running on [dev-5.pc](http://dev-5.pc/info)
 
 Listed [HERE](https://github.com/dataquest-dev/kb/blob/main/devops.md#dev-5).
 
