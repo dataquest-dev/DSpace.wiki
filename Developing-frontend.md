@@ -10,3 +10,11 @@
 # Frequent test error:
 `this.translate.get is not a function` - maybe do not define a new translateServiceStub but use `TranslateModule.forRoot(),` in the imports.
  
+
+# Disable SSR
+It is possible to disable SSR in production by using
+```yml
+environment:
+  universal:
+    preboot: false
+```
