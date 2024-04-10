@@ -35,6 +35,9 @@ Command `solr -f -m 4g` (where -m 4g is argument specifying 4GB of memory) can b
 **Reason:** FE tests use database dump which is not up to date with BE docker test image.
 **Solution:** You must update test BE docker - update branch `dtq-dev`
 
+### Caused by: java.lang.NullPointerException: Cannot invoke "org.dspace.submit.factory.SubmissionServiceFactory.getSubmissionConfigService()" because the return value of "org.dspace.submit.factory.SubmissionServiceFactory.getInstance()" is null
+**Check if the solr is started**
+
 
 # Known Errors
 ## Failing integration tests
