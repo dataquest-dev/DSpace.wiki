@@ -210,9 +210,13 @@ if ($http_accept ~ "(.*cmdi.xml*)"){
 ```
 
 ### Check
-To check first part, use command like `curl -k https://dspacehost.com/handle/1234/56789?format=cmdi -L`
+To check first part, use command like 
 
-To check second part, use command like `curl -k https://dspacehost.com/handle/1234/56789 -L -H "Accept: application/x-cmdi+xml"`
+`curl -k https://dspacehost.com/handle/1234/56789?format=cmdi -L`
+
+To check second part, use command like 
+
+`curl -k https://dspacehost.com/handle/1234/56789 -L -H "Accept: application/x-cmdi+xml"`
 
 ***
 
