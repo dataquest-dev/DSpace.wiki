@@ -38,6 +38,11 @@ Command `solr -f -m 4g` (where -m 4g is argument specifying 4GB of memory) can b
 ### Caused by: java.lang.NullPointerException: Cannot invoke "org.dspace.submit.factory.SubmissionServiceFactory.getSubmissionConfigService()" because the return value of "org.dspace.submit.factory.SubmissionServiceFactory.getInstance()" is null
 **Check if the solr is started**
 
+### Caused by: org.hibernate.HibernateException: Calling method 'contains' is not valid without an active transaction (Current status: MARKED_ROLLBACK)
+Finally we found out what was the problem. The test `VersioningWithRelationshipsIT#test_placeRecalculationAfterDelete_complex` has some `context.commit()` calls, which set all previously fetched entities as DETACHED (e.g., Collection). And we were trying to update the Item's metadata in the `ItemServiceImpl#update` method after setting it's `owning_collection` in the `finishItem()`. Here is a moment when the error Calling method 'contains' is not valid without an active transaction (Current status: MARKED_ROLLBACK)  came. By updating Item's metadata in the `ItemServiceImpl#updatethe` Java is trying to persist Item's owning collection (because of `CascadeType.persist`), but that Collection object is already committed, therefore DETACHED. 
+
+I'm going to fix it by moving the code where is updating Item's metadata from ItemServiceImpl#update to ItemServiceImpl#populateMetadata
+
 
 # Known Errors
 ## Failing integration tests
