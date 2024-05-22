@@ -30,7 +30,7 @@ It means wrong path path was specified and the **file is not updating**!
 
 **Important:**
  
-- Do not forget to change upload limit size on Nginx
+- Do not forget to change upload limit size on Nginx (https://github.com/dataquest-dev/DSpace/wiki/Developing-dev-5#set-up-nginx)
 - Tomcat which is running on Docker could have limited size and therefore attempts to upload big file to _/temp_ directory would fail. In this case,
 increase size or create new volume.
 - If you want to test this functionality, you can check out [this page](Dataquest#create-big-file-in-tomcat)
