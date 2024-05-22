@@ -148,3 +148,24 @@ After finishing debugging, issue command
 to forbid debugging connections.
 
 Note: Please wait between issuing commands for redebug and undebug at least for a minute or ensure through `docker logs dspace` that server is running, before issuing the commands. 
+
+## Set up nginx
+### 8443
+`/opt/dockerized-nginx-with-shibboleth/nginx/conf/templates/default.conf.template` 
+```
+ location /server/ {
+        include proxy_params;
+        client_max_body_size ${NGINX_MAX_BODY_SIZE};
+
+        ## Timeout ##
+        proxy_connect_timeout 6000;
+        proxy_send_timeout 6000;
+        proxy_read_timeout 6000;
+        send_timeout 6000;
+
+        proxy_pass http://tomcat;
+    }
+```
+
+### 82, 85, 86
+`/etc/nginx/nginx.conf` 
