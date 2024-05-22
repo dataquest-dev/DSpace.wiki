@@ -166,6 +166,6 @@ Note: Please wait between issuing commands for redebug and undebug at least for 
         proxy_pass http://tomcat;
     }
 ```
-
+`sudo docker restart dockerized-nginx-with-shibboleth-nginx-1`
 ### 82, 85, 86
 `/etc/nginx/nginx.conf` 
