@@ -19,3 +19,16 @@ stream {
 ```
 to `/etc/nginx/nginx.conf`.
 
+and
+
+```nginx
+
+# handle server HTTP
+server {
+    listen 8000;
+    location / {
+        proxy_pass http://localhost:8008;
+    }
+}
+```
+to some site in `/etc/nginx/sites-enabled`.
