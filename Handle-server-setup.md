@@ -9,7 +9,9 @@ It seems that in some cases, IPs in `/dspace/handle/config.dct` must be replace 
 `sudo docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' dspace0` (executed on host, not in container, obviously).
 
 ### Exposing with Nginx
-add 
+Ports according to official documentation https://www.handle.net/hnr_support.html (paragraph 5).
+
+Add to `/etc/nginx/nginx.conf`:
 
 ```nginx
 stream {
@@ -20,9 +22,9 @@ stream {
     }
 }
 ```
-to `/etc/nginx/nginx.conf`.
+to `/etc/nginx/nginx.conf`:
 
-and
+Add to some site in `/etc/nginx/sites-enabled`.
 
 ```nginx
 
@@ -34,4 +36,3 @@ server {
     }
 }
 ```
-to some site in `/etc/nginx/sites-enabled`.
