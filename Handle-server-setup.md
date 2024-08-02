@@ -31,9 +31,9 @@ Add to some site in `/etc/nginx/sites-enabled`.
 
 # handle server HTTP
 server {
-    listen 8000;
+    listen 8011;
     location / {
-        proxy_pass http://localhost:8008;
+        proxy_pass http://localhost:8010;
     }
 }
 
@@ -48,3 +48,6 @@ server {
         proxy_pass http://localhost:8010;
     }
 ```
+
+### Allow the firewall
+`sudo  iptables -I INPUT -p tcp --dport 8011 -j ACCEPT`
