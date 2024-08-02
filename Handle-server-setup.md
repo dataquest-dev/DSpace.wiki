@@ -1,6 +1,6 @@
 ### Generating config & running
 Handle server runs within backend container (`dspace`).
-In order to run the following script, dependecy `host` must be installed, like this: `apt update && apt install host -y`
+In order to run the following script, dependecy `host` must be installed, like this: `apt update && apt install host -y` and for installing the `stream` run this command `sudo apt -y install libnginx-mod-stream`
 During installation, the config must be manually created by calling `/dspace/bin/make-handle-config`, see
 https://github.com/dataquest-dev/dspace-angular/blob/dtq-dev/.github/workflows/deploy.yml#L93-L101
 for all the steps necessary. 
