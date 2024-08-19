@@ -37,6 +37,7 @@ server {
     }
 }
 
+server {
 # handle server HTTPS
     server_name <SERVER_NAME>;
     listen 8011 ssl;
@@ -47,6 +48,7 @@ server {
     location / {
         proxy_pass http://localhost:8010;
     }
+}
 ```
 
 ### Allow the firewall
