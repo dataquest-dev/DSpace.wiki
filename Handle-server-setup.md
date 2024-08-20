@@ -6,8 +6,7 @@ https://github.com/dataquest-dev/dspace-angular/blob/dtq-dev/.github/workflows/d
 for all the steps necessary. 
 `docker-compose-rest.yml` is prepared, so that the handle folder is in volume and entrypoint is set, so that on restart, handle server starts.
 
-It seems that in some cases, IPs in `/dspace/handle-server/config.dct` must be replace by IP from
-`sudo docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' dspace0` (executed on host, not in container, obviously).
+Change IPs in `/dspace/handle-server/config.dct` to `0.0.0.0` - because the Docker could have different IP address (executed on host, not in container, obviously).
 
 ### Exposing with Nginx
 Ports according to official documentation https://www.handle.net/hnr_support.html (paragraph 5).
