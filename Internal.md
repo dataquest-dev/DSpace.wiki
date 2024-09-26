@@ -1,4 +1,5 @@
 # Pre deploy check-list
+### Version: 2024/Sep/26
 - [ ] Verify BE is configured (clarin-dspace.cfg, dspace.cfg, submission-forms.xml, local.cfg with API KEYs)
 - [ ] Verify FE is configured (config.prod.yml)
 - [ ] Set up CRON jobs (dspace spring cron, crontab, and/or systemctl cron for letsencrypt)
@@ -115,6 +116,7 @@
 ```
 
 # Post deploy check-list
+### Version: 2024/Sep/26
 This is a list that should be checked after new deploy to ensure some of the functionality and stability
 
 - [ ] Nginx proxy timeouts and caches
