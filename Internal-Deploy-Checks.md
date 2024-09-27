@@ -88,7 +88,7 @@
    * use Chrome Lighthouse for every page
    * check favicons size, type - https://github.com/dataquest-dev/dspace-angular/blob/533d8d1d5a973c27d8fdb9d589e81e3f50b9591d/src/config/default-app-config.ts#L357
 - [ ] Set up API-KEYs (google.analytics, sherpa.romeo.apikey, sherpa.romeo.url)
-- [ ] Solr reindex sequence - When the user add a new Item the solr statistics are updated every 30minutes - is it OK?
+- [ ] Solr reindex sequence - When the user add a new Item the solr statistics are updated every 10minutes - is it OK? If not, change it here: https://github.com/dataquest-dev/DSpace/blob/dtq-dev/dspace/solr/statistics/conf/solrconfig.xml#L53
 - [ ] Has the customer some special group of users? E.g., the user could see the bitstream, but not the metadata
 - [ ] DO NOT USE `localhost` use `127.0.0.1` because of ipv6
 - [ ] docker-compose volume must point to existing file because it creates a new one folder
