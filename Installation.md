@@ -97,9 +97,9 @@ Make sure you know and are able to access installed/extracted software.
 
 - java JDK, [version 17.0.7](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
 - maven, [version 3.8.1](https://archive.apache.org/dist/maven/maven-3/3.8.1/binaries/)
-- ant, [version 1.10.13](https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.13-bin.zip)
+- ant, [version 1.10.15](https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.15-bin.zip)
 - postgres, [version 13.11](https://get.enterprisedb.com/postgresql/postgresql-13.11-1-windows-x64.exe)
-- solr, [version 8.11.2](https://dlcdn.apache.org/lucene/solr/8.11.2/solr-8.11.2.zip)
+- solr, [version 8.11.4](https://dlcdn.apache.org/lucene/solr/8.11.4/solr-8.11.4.zip)
 - tomcat, https://dlcdn.apache.org/tomcat/tomcat-9/
 - git
 - Node.js, [version 16.20.0](https://nodejs.org/download/release/v16.20.0/node-v16.20.0-x64.msi)
