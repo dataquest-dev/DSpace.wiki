@@ -10,9 +10,8 @@
 7. Import OAI:
 In DSpace, go to Exec and run the following commands:
 bash
-Copy code
-`cd /dspace/bin  
-./dspace oai import -c`
+`cd /dspace/bin`  
+`./dspace oai import -c`
 
 **Notes:**
 If you make modifications to the elg.xsl file, you will need to rebuild the backend container:
