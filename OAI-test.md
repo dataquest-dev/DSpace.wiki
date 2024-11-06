@@ -21,8 +21,6 @@ Delete dspace0.
 Run the command to create the containers again.
 Execute the OAI import commands.
 
-## How to Run OAI Test
-
 ### Running from PyCharm:
 
 1. Create a new configuration.
