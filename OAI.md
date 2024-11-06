@@ -1,7 +1,7 @@
 ## How to run oai tests locally
 1. Modify test_oai/__init__.py to add "elg" to the tested formats list (line 56).
 2. Run the DSpace database with data (use a dump from dev-5).
-3. Modify the db__P__url variable in dspace-angular/docker-compose-rest.yml to point to your local IP and port of the running DSpace database.
+3. Modify the `db__P__url` variable in dspace-angular/docker-compose-rest.yml to point to your local IP and port of the running DSpace database.
 4. Add the following line to the pg_hba.conf file in PostgreSQL:
 host all all [your local host address]/32 md5
 5. Copy the elg.xsl file from the DSpace backend to the docker/ directory. Then, add this line to the docker-compose-rest.yml file under the services/dspace section:
