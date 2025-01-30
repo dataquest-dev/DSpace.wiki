@@ -235,7 +235,30 @@ To check second part, use command like
 
 ***
 
-# Please note
+## CRON jobs
+run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
+```
+30 22 * * * cd /app && ./run-cli-command filter-media
+
+0 23 * * * cd /app && ./run-cli-command oai import
+
+0 0 * * * cd /app && ./run-cli-command index-discovery
+
+0 2 * * * cd /app && ./run-cli-command stats-util -i (This removes any known web spiders from your usage statistics)
+
+1 3 * * * cd /app && ./run-cli-command subscription-send -f D
+
+2 3 * * 0 cd /app && ./run-cli-command subscription-send -f W
+
+3 3 1 * * cd /app && ./run-cli-command subscription-send -f M
+
+0 4 1 * * cd /app && ./run-cli-command cleanup
+
+0 0 * * * cd /app && ./run-cli-command health-report -e <YOUR_EMAIL>
+```
+
+
+# NOTE
 
 ## OAI
 
