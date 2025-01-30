@@ -237,24 +237,21 @@ To check second part, use command like
 
 ## CRON jobs
 run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
+`chmod +x /path/to/run-cli-command-88.sh`
 ```
-30 22 * * * cd /app && ./run-cli-command filter-media
+0 23 * * * cd /app && ./run-cli-command-88.sh oai import
 
-0 23 * * * cd /app && ./run-cli-command oai import
+0 0 * * * cd /app && ./run-cli-command-88.sh index-discovery
 
-0 0 * * * cd /app && ./run-cli-command index-discovery
+1 3 * * * cd /app && ./run-cli-command-88.sh subscription-send -f D
 
-0 2 * * * cd /app && ./run-cli-command stats-util -i (This removes any known web spiders from your usage statistics)
+2 3 * * 0 cd /app && ./run-cli-command-88.sh subscription-send -f W
 
-1 3 * * * cd /app && ./run-cli-command subscription-send -f D
+3 3 1 * * cd /app && ./run-cli-command-88.sh subscription-send -f M
 
-2 3 * * 0 cd /app && ./run-cli-command subscription-send -f W
+0 4 1 * * cd /app && ./run-cli-command-88.sh cleanup
 
-3 3 1 * * cd /app && ./run-cli-command subscription-send -f M
-
-0 4 1 * * cd /app && ./run-cli-command cleanup
-
-0 0 * * * cd /app && ./run-cli-command health-report -e <YOUR_EMAIL>
+0 0 * * * cd /app && ./run-cli-command-88.sh health-report -e <YOUR_EMAIL>
 ```
 
 
