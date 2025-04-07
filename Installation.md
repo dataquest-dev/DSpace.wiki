@@ -87,8 +87,8 @@ docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.y
 To add administrator and other users, use following commands, docker compose files and .env exactly the same as above.
 
 ```
-docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
-docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml run --rm dspace-cli user --add -e user@test.edu -f firstname -l lastname -p password -c en -o organization
+docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
+docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -e user@test.edu -f firstname -l lastname -p user -c en -o organization
 ```
 
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
