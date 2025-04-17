@@ -14,7 +14,7 @@ After setting up `.env` file, run docker and create users.
 
 After docker containers are started, don't forget to [set up Nginx as specified below](#nginx), in order to be able to access DSpace from remote hosts.
 
-### a) Localhost
+### a) Localhost `.env` set-up
 
 When running on localhost, frontend MUST run in development mode. .env file example is here:
 
@@ -41,7 +41,7 @@ REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}${DSPACE_REST_NAMESPACE}
 UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
 ```
 
-### b) Public
+### b) Public `.env` set-up
 
 Example of .env in frontend:
 ```
