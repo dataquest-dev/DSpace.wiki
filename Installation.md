@@ -6,6 +6,8 @@ Docker compose v2 is required. On Linux it does not always come default, so if n
 
 All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
 
+Install [Docker Desktop](https://www.docker.com/get-started/)
+
 In order to run dspace in docker, `.env` file with environment variables is necessary. 
 
 There are two basic scenarions, that require slightly different configuration. 
@@ -78,9 +80,11 @@ In both versions, it is possible to modify first section of values. Instance is 
 DSPACE_VER refers to image tag, most are in this list: [[Developing-dev-5#multiple-instances-running-on-dev-5pc]]
 
 
-Then run commands for starting docker (you can replace `dspace-project-name` with something suitable for you):
+After setting up `.env` file, run commands for starting docker (you can replace `dspace-project-name` with something suitable for you):
 ```
 docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
+```
+```
 docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
 ```
 
@@ -88,7 +92,7 @@ To add administrator and other users, use following commands, docker compose fil
 
 ```
 docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
-docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -e user@test.edu -f firstname -l lastname -p user -c en -o organization
+docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -m user@test.edu -g firstname -l lastname -p user -c en -o organization
 ```
 
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for command as specified above. Just modify values if needed.
