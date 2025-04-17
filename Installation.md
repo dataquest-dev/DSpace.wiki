@@ -10,11 +10,11 @@ Install [Docker Desktop](https://www.docker.com/get-started/)
 
 In order to run dspace in docker, `.env` file with environment variables is necessary. 
 
-There are two basic scenarions, that require slightly different configuration. 
+There are two basic scenarions, that require slightly different configuration. (Localhost/Public)
 
 After docker containers are started, don't forget to set up [Nginx](#nginx) as specified below, in order to be able to access DSpace from remote hosts.
 
-### Localhost
+### a) Localhost
 
 When running on localhost, frontend MUST run in development mode. .env file example is here:
 
@@ -41,7 +41,7 @@ REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}${DSPACE_REST_NAMESPACE}
 UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
 ```
 
-### Public
+### b) Public
 
 Example of .env in frontend:
 ```
