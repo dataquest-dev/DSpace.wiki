@@ -73,6 +73,8 @@ UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
 # JAVA_OPTS=-Xmx4g
 ```
 
+<hr>
+
 It is possible you will need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out $INSTANCE part and just use port number.
 
 In both versions, it is possible to modify first section of values. Instance is arbitrary number, but enables several dspace instances to run on the same machine. Be sure to use different project names (`-p` parameter for docker compose)! Also be sure to check if your machine has sufficient resources (CPU, RAM) for that. 
