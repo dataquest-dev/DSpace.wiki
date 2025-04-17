@@ -8,9 +8,9 @@ All necessary files are in frontend repository, so first, checkout [the reposito
 
 Install [Docker Desktop](https://www.docker.com/get-started/)
 
-In order to run dspace in docker, `.env` file with environment variables is necessary. 
+In order to run dspace in docker, `.env` file with environment variables is necessary. There are two basic scenarions, that require slightly different configuration. (Localhost/Public)
 
-There are two basic scenarions, that require slightly different configuration. (Localhost/Public)
+After setting up `.env` file, run docker and create users.
 
 After docker containers are started, don't forget to [set up Nginx as specified below](#nginx), in order to be able to access DSpace from remote hosts.
 
