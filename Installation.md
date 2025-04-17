@@ -1,7 +1,7 @@
 There are two ways to install dspace. First is in docker, which is
 easier and preferred. Second consists of downloading all necessary software, matching versions,
 configuring it, compiling, installing and running. 
-## Running dspace in docker
+## RUNNING DSPACE IN DOCKER
 * Install [Docker Desktop](https://www.docker.com/get-started/)
 
 * Docker compose v2 is required. On Linux it does not always come default, so if necessary, install it with [official guide](https://docs.docker.com/compose/install/linux/).
@@ -112,7 +112,7 @@ In folder with docker compose files (`docker` file in the above) it is also poss
 The main rule is just to be careful. 
 When volume is mounted on another disk, Docker doesn't allow removal of volume. Instead, error is displayed: `Error response from daemon: remove <volume-name>: Unable to remove a directory outside of the local volume root /var/lib/docker: /<path-to-docker-storage>/volumes/test/_data`. It is possible to use this fact to add another layer of protection of volumes by placing them on another disk (which is sometimes necessary in any case, due to data size). It can be done simply by sym link `/var/lib/docker/volumes` to specified place on another disk. But be sure to test it before relying on it.
 
-## Running dspace without docker
+## RUNNING DSPACE WITHOUT DOCKER
 There are [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
 However, they are quite long and extensive and some parts are not necessary. They also list several possible versions, so here is shortened list. Consult the original instructions, if anything is unclear.
 
