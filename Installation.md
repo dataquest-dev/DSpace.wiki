@@ -291,8 +291,6 @@ run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
 
 # NOTE
 
-<br>
-
 ## OAI
 
 There exists fear, that OAI might be unstable. Please check if OAI shows items after adding (or harvesting) many of them.
