@@ -92,6 +92,8 @@ To add administrator and other users, use following commands, docker compose fil
 
 ```
 docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
+```
+```
 docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -m user@test.edu -g firstname -l lastname -p user -c en -o organization
 ```
 
