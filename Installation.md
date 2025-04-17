@@ -125,8 +125,9 @@ When volume is mounted on another disk, Docker doesn't allow removal of volume. 
 There are [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
 However, they are quite long and extensive and some parts are not necessary. They also list several possible versions, so here is shortened list. Consult the original instructions, if anything is unclear.
 
+<br>
 
-## Required software
+### Required software
 Make sure you know and are able to access installed/extracted software.
 
 - java JDK, [version 17.0.7](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
@@ -140,7 +141,9 @@ Make sure you know and are able to access installed/extracted software.
 - yarn, install after node with command `npm install --global yarn` 
   - We had issues, if user home folder contained accents (e.g. `C:/Users/Jonáš Kováčik`) so we recommend having home folder that does not contain any punctuation 
 
-## Installation
+<br>
+
+### Installation
 
 - create database
   - go to database installation folder
@@ -165,7 +168,9 @@ Make sure you know and are able to access installed/extracted software.
 - download [frontend sources](https://github.com/dataquest-dev/dspace-angular)
 - use command `yarn install`
 
-## Running dspace
+<br>
+
+### Running dspace
 
 - make sure your database is running (it should be automatically)
 - (go to frontend sources)
@@ -173,7 +178,9 @@ Make sure you know and are able to access installed/extracted software.
 - start solr by `solr start`
 - start tomcat by using `catalina run`
 
-## Notes
+<br>
+
+### Notes
 .env file can contain the following additional variables, to configure S3
 ```
 S3_STORAGE=1
