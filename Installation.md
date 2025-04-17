@@ -1,7 +1,7 @@
 There are two ways to install dspace. First is in docker, which is
 easier and preferred. Second consists of downloading all necessary software, matching versions,
 configuring it, compiling, installing and running. 
-## RUNNING DSPACE IN DOCKER
+# RUNNING DSPACE IN DOCKER
 * Install [Docker Desktop](https://www.docker.com/get-started/)
 
 * Docker compose v2 is required. On Linux it does not always come default, so if necessary, install it with [official guide](https://docs.docker.com/compose/install/linux/).
@@ -121,7 +121,7 @@ When volume is mounted on another disk, Docker doesn't allow removal of volume. 
 
 <br>
 
-## RUNNING DSPACE WITHOUT DOCKER
+# RUNNING DSPACE WITHOUT DOCKER
 There are [original installation instructions from vanilla dspace](https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace).
 However, they are quite long and extensive and some parts are not necessary. They also list several possible versions, so here is shortened list. Consult the original instructions, if anything is unclear.
 
@@ -195,6 +195,8 @@ S3_REGION_NAME=us-east-1
 ```
 This should be valid since version 7.5. First two must remain as is, in order to enable S3. The rest can (should) be modified.
 
+<br>
+
 # Nginx
 
 Whole server block should look like this:
@@ -227,6 +229,8 @@ This assumes the following:
   - DSPACE_REST_URL: dspace.url/server/
 
 Of course, if some ports are different, change them in cofiguration. 
+
+<br>
 
 ## CMDI data for machines
 Returning just cmdi metadata must be ensured in clarin installations Add this to `location /` block from above. 
@@ -261,6 +265,8 @@ To check second part, use command like
 
 ***
 
+<br>
+
 ## CRON jobs
 run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
 `chmod +x /path/to/run-cli-command-88.sh`
@@ -281,7 +287,11 @@ run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
 ```
 
 
+<br>
+
 # NOTE
+
+<br>
 
 ## OAI
 
