@@ -84,6 +84,8 @@ In both versions, it is possible to modify first section of values. Instance is 
 DSPACE_VER refers to image tag, most are in this list: [[Developing-dev-5#multiple-instances-running-on-dev-5pc]]
 
 
+### Run docker
+
 After setting up `.env` file, run commands for starting docker (you can replace `dspace-project-name` with something suitable for you):
 ```
 docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
