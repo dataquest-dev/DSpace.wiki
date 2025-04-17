@@ -2,17 +2,17 @@ There are two ways to install dspace. First is in docker, which is
 easier and preferred. Second consists of downloading all necessary software, matching versions,
 configuring it, compiling, installing and running. 
 ## Running dspace in docker
-Docker compose v2 is required. On Linux it does not always come default, so if necessary, install it with [official guide](https://docs.docker.com/compose/install/linux/).
+* Install [Docker Desktop](https://www.docker.com/get-started/)
 
-All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
+* Docker compose v2 is required. On Linux it does not always come default, so if necessary, install it with [official guide](https://docs.docker.com/compose/install/linux/).
 
-Install [Docker Desktop](https://www.docker.com/get-started/)
+* All necessary files are in frontend repository, so first, checkout [the repository](https://github.com/dataquest-dev/dspace-angular) from github.
 
-In order to run dspace in docker, `.env` file with environment variables is necessary. There are two basic scenarions, that require slightly different configuration. (Localhost/Public)
+* In order to run dspace in docker, `.env` file with environment variables is necessary. There are two basic scenarions, that require slightly different configuration. (Localhost/Public)
 
-After setting up `.env` file, run docker and create users.
+* After setting up `.env` file, run docker and create users.
 
-After docker containers are started, don't forget to [set up Nginx as specified below](#nginx), in order to be able to access DSpace from remote hosts.
+* After docker containers are started, don't forget to [set up Nginx as specified below](#nginx), in order to be able to access DSpace from remote hosts.
 
 <hr>
 
