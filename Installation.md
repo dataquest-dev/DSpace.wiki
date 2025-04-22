@@ -89,19 +89,19 @@ DSPACE_VER refers to the image tag, most are in this list: [[Developing-dev-5#mu
 
 After setting up `.env` file, run the commands for starting Docker (you can replace `dspace-project-name` with something suitable for you):
 ```
-docker-compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
+docker compose --env-file .env -f docker/docker-compose.yml -f docker/docker-compose-rest.yml pull
 ```
 ```
-docker-compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
+docker compose --env-file .env -p dspace-project-name -f docker/docker-compose.yml -f docker/docker-compose-rest.yml up -d --no-build
 ```
 
 To add administrator and other users, use the following commands, docker compose files and .env exactly the same as above.
 
 ```
-docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
+docker compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli create-administrator -e test@test.edu -f firstname -l lastname -p password -c en -o organization
 ```
 ```
-docker-compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -m user@test.edu -g firstname -l lastname -p user -c en -o organization
+docker compose --env-file .env -p dspace-project-name -f docker/cli.yml -f docker/docker-compose-rest.yml run --rm dspace-cli user --add -m user@test.edu -g firstname -l lastname -p user -c en -o organization
 ```
 
 Obviously, it is possible to change parameters like -e for email, -m for email, -f for first name, -g for given name, -s for surname, -l for last name, -p for password, -o for organization. Only use the arguments for the command as specified above. Just modify values if needed.
