@@ -48,7 +48,7 @@ Edit `[dspace]/config/spring/api/identifier-service.xml` and enable the necessar
 ```
 **Note: **If you want to support versioning, use:
 ```
-class="org.dspace.identifier.DOIIdentifierProvider"
+class="org.dspace.identifier.VersionedDOIIdentifierProvider"
 ```
 **4. Configure DOI Credentials and Settings**
 
