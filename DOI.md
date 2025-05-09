@@ -8,11 +8,13 @@ is supposed to be `mds(.test).datacite.org` not `api(.test).datacite.org`.
 
 ## Setup Instructions
 **1. Enable DOI in Event Consumers**
+
 In your `local.cfg` or equivalent config, ensure that doi is included in the `event.dispatcher.default.consumers` property: 
 ```
 event.dispatcher.default.consumers = ... ,doi
 ```
 **2. Update XSL for Custom Metadata**
+
 If you're using custom metadata types (e.g., `dc.type = corpus`), make sure `DIM2DataCite.xsl` handles them appropriately.
 Example from Lindat configuration:
 ```
@@ -24,6 +26,7 @@ Example from Lindat configuration:
 </xsl:when>
 ```
 **3. Enable DOIIdentifierProvider in Spring Config**
+
 Edit `[dspace]/config/spring/api/identifier-service.xml` and enable the necessary Spring beans:
 ```
 <bean id="org.dspace.identifier.DOIIdentifierProvider"
@@ -48,6 +51,7 @@ Edit `[dspace]/config/spring/api/identifier-service.xml` and enable the necessar
 class="org.dspace.identifier.DOIIdentifierProvider"
 ```
 **4. Configure DOI Credentials and Settings**
+
 In `local.cfg`, add the following configuration with values appropriate to your DOI provider setup:
 ```
 identifier.doi.user = your-username
@@ -56,6 +60,7 @@ identifier.doi.prefix = 10.xxxx
 identifier.doi.namespaceseparator = /
 ```
 **5. Set Up Cronjobs or Scheduled Tasks**
+
 To automate the DOI lifecycle, add the following to your crontab or scheduling tool:
 ```
 [dspace]/bin/dspace doi-organiser -u -q   # Update metadata
