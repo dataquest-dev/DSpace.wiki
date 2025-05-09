@@ -1,6 +1,6 @@
 ## References
-* Pull Request: [dataquest-dev/DSpace#883](https://github.com/dataquest-dev/DSpace/pull/883)
-* Official Documentation: [DOI Digital Object Identifier – DSpace 7.x]
+* **Pull Request:** [dataquest-dev/DSpace#883](https://github.com/dataquest-dev/DSpace/pull/883)
+* **Official Documentation:** [DOI Digital Object Identifier – DSpace 7.x]
 
 **Note:** The `DATACITE_HOST` in `/config/spring/api/identifier-service.xml` 
 is supposed to be `mds(.test).datacite.org` not `api(.test).datacite.org`.
