@@ -1,4 +1,3 @@
-# DOI
 ## References
 * Pull Request: [dataquest-dev/DSpace#883](https://github.com/dataquest-dev/DSpace/pull/883)
 * Official Documentation: [DOI Digital Object Identifier – DSpace 7.x]
