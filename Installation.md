@@ -254,6 +254,21 @@ if ($http_accept ~ "(.*cmdi.xml*)"){
 
 ```
 
+assuming the FE and BE are behind the same host (proxy); you can:
+
+```
+    # CMDI content - # replace repository-ng with your path prefix, or tweak the regexp as above
+    if ($arg_format ~* "cmdi"){
+        rewrite ^/repository-ng/handle/(.*)$ /repository-ng/server/cmdi/oai-metadata?metadataPrefix=cmdi&handle=$1? last;
+    }
+
+    if ($http_accept = "application/x-cmdi+xml"){
+        rewrite ^/repository-ng/handle/(.*)$ /repository-ng/server/cmdi/oai-metadata?metadataPrefix=cmdi&handle=$1? last;
+    }
+    # /CMDI content
+```
+
+
 ### Check
 To check the first part, use a command like 
 
