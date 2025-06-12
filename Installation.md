@@ -286,6 +286,27 @@ run-cli-command.sh = `sudo docker exec -w /dspace/bin dspace8 ./dspace "$@"`
 0 0 * * * cd /app && ./run-cli-command-88.sh health-report -e <YOUR_EMAIL>
 ```
 
+or
+```
+cat /etc/cron.d/lindatrepo
+MAILTO=root
+RUNCMD="docker compose -p lindatrepo exec dspace /dspace/bin/dspace"
+
+0 23 * * * root $RUNCMD oai import
+
+0 0 * * * root $RUNCMD index-discovery
+
+1 3 * * * root $RUNCMD subscription-send -f D
+
+2 3 * * 0 root $RUNCMD subscription-send -f W
+
+3 3 1 * * root $RUNCMD subscription-send -f M
+
+0 4 1 * * root $RUNCMD cleanup -v
+
+0 0 * * * root $RUNCMD health-report -e <YOUR_EMAIL>
+```
+
 
 <br>
 
