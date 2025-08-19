@@ -36,6 +36,9 @@ Enable direct S3 download via presigned URLs:
 Enable/disable keeping a local copy alongside S3: 
 `sync.storage.service.enabled = true`
 
+Enable/disable multipart uploads to S3 (formerly false):
+`s3.upload.by.parts.enabled = false`
+
 ## Storage & Synchronization Modes
 
 The storage behavior depends on four factors:
@@ -43,7 +46,7 @@ The storage behavior depends on four factors:
 THIS: 1. **`bitstream.store_number`**
 2. **`assetstore.s3.enabled`** (on/off switch)  
 3. **`assetstore.index.primary`** (which storage is primary for downloads)  
-4. **`sync.storage.service.enabled`** (whether bitstreams are mirrored in both local + S3)  
+4. **`sync.storage.service.enabled`** (whether bitstreams are mirrored in both local + S3) 
 
 ---
 
