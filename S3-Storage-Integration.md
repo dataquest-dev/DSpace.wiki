@@ -1,5 +1,3 @@
-# S3 Storage Integration in ClarinDSpace
-
 ## Overview
 ClarinDSpace supports storing and serving bitstreams from **S3-compatible object storage**.  
 When enabled, bitstreams can be uploaded directly into S3 and downloaded by clients using **presigned URLs**.  
