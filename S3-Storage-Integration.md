@@ -36,6 +36,19 @@ Enable direct S3 download via presigned URLs:
 Enable/disable keeping a local copy alongside S3: 
 `sync.storage.service.enabled = true`
 
+ - **true** → new uploads are stored in both the local assetstore and the S3 bucket.  
+    Bitstreams get `store_number=77`. Downloads still come from the primary store (`assetstore.index.primary`).  
+    ⚠️ If S3 is down or the file is missing, the local copy is not automatically used.  
+
+  - **false** → new uploads are stored only in the primary store.  
+    If the primary is S3, nothing is written locally. If the primary is local, S3 is not used at all.  
+
+  **Examples:**  
+  1. New repo, sync=true → files stored in `/assetstore/` and S3.  
+  2. New repo, sync=false with S3 primary → files go only to S3.  
+  3. Existing repo enabling S3 later, sync=false → old files remain local, new ones go only to S3.  
+  4. Existing repo enabling S3 later, sync=true → old files remain local, new ones go to both local and S3.
+
 Enable/disable multipart uploads to S3 (formerly false):
 `s3.upload.by.parts.enabled = false`
 
