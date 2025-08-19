@@ -41,6 +41,18 @@ DSPACE_UI_NAMESPACE=/
 
 REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}${DSPACE_REST_NAMESPACE}
 UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
+
+# ===== S3 Storage =====
+S3_STORAGE=1
+S3_ENABLED=true
+S3_BUCKET=YOUR_BUCKET_NAME          # replace with your S3 bucket
+S3_SUBFOLDER=assetstore
+S3_ACCESS=YOUR_ACCESS_KEY           # replace with your S3 access key
+S3_SECRET=YOUR_SECRET_KEY           # replace with your S3 secret key
+S3_ENDPOINT=YOUR_S3_ENDPOINT_URL    # replace with your S3 endpoint URL like s3.cl4.du.cesnet.cz
+S3_RELATIVE_PATH=true
+S3_PATH_STYLE_ACCESS=false
+S3_REGION_NAME=
 ```
 
 ### b) Public `.env` set-up
@@ -70,6 +82,18 @@ DSPACE_UI_NAMESPACE=/
 REST_URL=http://${DSPACE_HOST}:${DSPACE_REST_PORT}${DSPACE_REST_NAMESPACE}
 UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
 
+# ===== S3 Storage =====
+S3_STORAGE=1
+S3_ENABLED=true
+S3_BUCKET=YOUR_BUCKET_NAME          # replace with your S3 bucket
+S3_SUBFOLDER=assetstore
+S3_ACCESS=YOUR_ACCESS_KEY           # replace with your S3 access key
+S3_SECRET=YOUR_SECRET_KEY           # replace with your S3 secret key
+S3_ENDPOINT=YOUR_S3_ENDPOINT_URL    # replace with your S3 endpoint URL like s3.cl4.du.cesnet.cz
+S3_RELATIVE_PATH=true
+S3_PATH_STYLE_ACCESS=false
+S3_REGION_NAME=
+
 # If you want to set up JAVA_OPTS
 # Server memory limit (4GB)
 # JAVA_OPTS=-Xmx4g
@@ -79,7 +103,7 @@ UI_URL=http://${DSPACE_HOST}:${UI_PORT}${DSPACE_UI_NAMESPACE}
 
 You may need to change DSPACE_REST_PORT to something else, e.g.443. Feel free to leave out the $INSTANCE part and just use the port number.
 
-In both versions, it is possible to modify the first section of values. An instance is an arbitrary number, but enables several DSpace instances to run on the same machine. Be sure to use different project names (`-p` parameter for Docker Compose)! Also, be sure to check if your machine has sufficient resources (CPU, RAM) for that. 
+In both versions, it is possible to modify the first section of values. An instance is an arbitrary number, but enables several DSpace instances to run on the same machine. Remember to replace S3_BUCKET, S3_ACCESS, S3_SECRET, S3_ENDPOINT and S3_REGION_NAME with your own configuration values.  Be sure to use different project names (`-p` parameter for Docker Compose)! Also, be sure to check if your machine has sufficient resources (CPU, RAM) for that. 
 
 DSPACE_VER refers to the image tag, most are in this list: [[Developing-dev-5#multiple-instances-running-on-dev-5pc]]
 
