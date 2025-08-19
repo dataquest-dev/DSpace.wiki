@@ -37,7 +37,7 @@ Enable/disable keeping a local copy alongside S3:
 `sync.storage.service.enabled = true`
 
  - **true** → new uploads are stored in both the local assetstore and the S3 bucket.  
-    Bitstreams get `store_number=77`. Downloads still come from the primary store (`assetstore.index.primary`).  
+    Bitstreams get `store_number=77` in db. Downloads still come from the primary store (`assetstore.index.primary`).  
     ⚠️ If S3 is down or the file is missing, the local copy is not automatically used.  
 
   - **false** → new uploads are stored only in the primary store.  
@@ -56,7 +56,7 @@ Enable/disable multipart uploads to S3 (formerly false):
 
 The storage behavior depends on four factors:
 
-THIS: 1. **`bitstream.store_number`**
+1. **bitstream `store_number` from db**
 2. **`assetstore.s3.enabled`** (on/off switch)  
 3. **`assetstore.index.primary`** (which storage is primary for downloads)  
 4. **`sync.storage.service.enabled`** (whether bitstreams are mirrored in both local + S3) 
@@ -70,7 +70,6 @@ THIS: 1. **`bitstream.store_number`**
 ### Download
 - Downloads always happen **from the primary storage** (`assetstore.index.primary`).  
 - ⚠️ If a file is missing in S3 but present locally, there is **no automatic fallback** to local storage.  
-
 ---
 
 ## Use Cases
@@ -81,16 +80,16 @@ THIS: 1. **`bitstream.store_number`**
 
 ### 2. Existing Repository (adding S3 later)
 - **2.1 Replace local storage**  
-   - Copy existing `assetstore` to S3 (e.g., via `s3cmd` or `rclone`).  
+   - Copy existing `assetstore` to S3.  
    - Update configuration to set S3 as primary (`assetstore.index.primary=1`).  
-THIS:   - Ensure `bitstream.store_number` values match the new storage setup.  
+   - Ensure bitstream `store_number` values in db match the new storage setup.  
 
 - **2.2 Extend with S3**  
    - **2.2.1 No sync** → Old files remain local, new files go to S3.  
    - **2.2.2 With sync** → New uploads are stored in both local + S3.  
      (But downloads still always come from primary, i.e., S3).  
 
-> ⚠️ Note: Bitstreams uploaded before S3 was enabled (with `store_number=77`) may become inaccessible once S3 is set as primary. The system assumes they are in S3.
+> ⚠️ Note: Bitstreams uploaded before S3 was enabled (with `store_number=77` in db) may become inaccessible once S3 is set as primary. The system assumes they are in S3.
 
 ---
 
@@ -101,20 +100,11 @@ THIS:   - Ensure `bitstream.store_number` values match the new storage setup.
 
 - **Ambiguous `store_number=77`**  
   - Used when `sync.storage.service.enabled=true`.  
-  - Does not clearly identify the storage location.  
-THIS:  - Suggested improvement: use explicit values (`0=local`, `1=S3`, `2=other`).  
+  - Does not clearly identify the storage location (like local, S3 or other).  
+  - Suggested improvement: use explicit values (`0=local`, `1=S3`, `2=other`).  
 
-- **Legacy bitstreams**  
-THIS:  Files uploaded before enabling S3 (with `store_number=77`) may break when S3 is set as primary.  
+- **Old bitstreams**  
+  - Files uploaded before enabling S3 (with `store_number=77` in db) may break when S3 is set as primary.  
 
 ---
-
-## Recommendations
-
-- For **new repositories**: configure S3 from the start and decide whether to enable sync.  
-- For **existing repositories**: prefer **full migration (2.1)** instead of hybrid setups.  
-THIS: - If sync is used, consider implementing a **download fallback strategy** (try S3 first, then local).  
-- Improve documentation for:  
-  - `.env` S3 settings (`S3_BUCKET`, `S3_ENDPOINT`, etc.)  
-  - Behavior of `sync.storage.service.enabled`  
 
