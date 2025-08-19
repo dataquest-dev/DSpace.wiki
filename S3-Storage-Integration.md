@@ -32,14 +32,14 @@ S3_ENDPOINT=https://s3.example.org
 
 ## Additional properties (local.cfg / dspace.cfg):
 
-# Enable direct S3 download via presigned URLs
-s3.download.direct.enabled = true
+**Enable direct S3 download via presigned URLs**
+`s3.download.direct.enabled = true`
 
-# Enable/disable keeping a local copy alongside S3
-sync.storage.service.enabled = true
+**Enable/disable keeping a local copy alongside S3**
+`sync.storage.service.enabled = true`
 
-# Enable/disable multipart upload to S3
-s3.upload.by.parts.enabled = false
+**Enable/disable multipart upload to S3**
+`s3.upload.by.parts.enabled = false`
 
 ## Storage & Synchronization Modes
 
