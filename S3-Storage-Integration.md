@@ -25,7 +25,7 @@ S3_ACCESS=XXXX
 S3_SECRET=XXXXXX
 S3_REGION_NAME=
 S3_PATH_STYLE_ACCESS=false
-S3_ENDPOINT=https://s3.example.org
+S3_ENDPOINT=your-endpoint
 ```
 
 ## Additional properties (local.cfg / dspace.cfg):
