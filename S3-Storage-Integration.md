@@ -28,8 +28,9 @@ S3_SECRET=XXXXXX
 S3_REGION_NAME=
 S3_PATH_STYLE_ACCESS=false
 S3_ENDPOINT=https://s3.example.org
+```
 
-Additional properties (local.cfg / dspace.cfg):
+## Additional properties (local.cfg / dspace.cfg):
 
 # Enable direct S3 download via presigned URLs
 s3.download.direct.enabled = true
