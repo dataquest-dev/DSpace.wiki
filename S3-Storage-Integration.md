@@ -1,16 +1,16 @@
 ## Overview
-ClarinDSpace supports storing and serving bitstreams from **S3-compatible object storage**.  
-When enabled, bitstreams can be uploaded directly into S3 and downloaded by clients using **presigned URLs**.  
+CLARIN-DSpace supports storing bitstreams from **S3-compatible object storage**.  
+When enabled, bitstreams can be uploaded directly into S3 and downloaded by clients using **presigned URLs** or standard download.  
 
 - This allows efficient and direct file transfer from S3 to the client.  
-- Download statistics are preserved (requests still pass through ClarinDSpace before the presigned URL is issued).  
+- Download statistics are preserved (requests still pass through CLARIN-DSpace before the presigned URL is issued).  
 - Presigned URLs can be configured with a short lifetime, since downloads are expected to start immediately.  
 
 ---
 
 ## Configuration
 
-S3 is configured through environment variables (`.env`) and application properties.  
+S3 is configured through environment variables in the `.env` or dspace configuration files.
 
 Example `.env` configuration:
 
@@ -36,14 +36,11 @@ Enable direct S3 download via presigned URLs:
 Enable/disable keeping a local copy alongside S3: 
 `sync.storage.service.enabled = true`
 
-Enable/disable multipart upload to S3: 
-`s3.upload.by.parts.enabled = false`
-
 ## Storage & Synchronization Modes
 
 The storage behavior depends on four factors:
 
-1. **`bitstream.store_number`** field in the database  
+THIS: 1. **`bitstream.store_number`**
 2. **`assetstore.s3.enabled`** (on/off switch)  
 3. **`assetstore.index.primary`** (which storage is primary for downloads)  
 4. **`sync.storage.service.enabled`** (whether bitstreams are mirrored in both local + S3)  
@@ -51,8 +48,8 @@ The storage behavior depends on four factors:
 ---
 
 ### Upload
-- If `s3.download.direct.enabled = true`, files are uploaded directly to S3.  
-- If `sync.storage.service.enabled = true`, files are stored **both in S3 and local assetstore**.  
+- If `s3.download.direct.enabled = true`, files are downloaded directly from S3 using presigned url.  
+- If `sync.storage.service.enabled = true`, files are stored **both in S3 and local storage**.  
 
 ### Download
 - Downloads always happen **from the primary storage** (`assetstore.index.primary`).  
@@ -70,7 +67,7 @@ The storage behavior depends on four factors:
 - **2.1 Replace local storage**  
    - Copy existing `assetstore` to S3 (e.g., via `s3cmd` or `rclone`).  
    - Update configuration to set S3 as primary (`assetstore.index.primary=1`).  
-   - Ensure `bitstream.store_number` values match the new storage setup.  
+THIS:   - Ensure `bitstream.store_number` values match the new storage setup.  
 
 - **2.2 Extend with S3**  
    - **2.2.1 No sync** → Old files remain local, new files go to S3.  
@@ -89,10 +86,10 @@ The storage behavior depends on four factors:
 - **Ambiguous `store_number=77`**  
   - Used when `sync.storage.service.enabled=true`.  
   - Does not clearly identify the storage location.  
-  - Suggested improvement: use explicit values (`0=local`, `1=S3`, `2=other`).  
+THIS:  - Suggested improvement: use explicit values (`0=local`, `1=S3`, `2=other`).  
 
 - **Legacy bitstreams**  
-  Files uploaded before enabling S3 (with `store_number=77`) may break when S3 is set as primary.  
+THIS:  Files uploaded before enabling S3 (with `store_number=77`) may break when S3 is set as primary.  
 
 ---
 
@@ -100,7 +97,7 @@ The storage behavior depends on four factors:
 
 - For **new repositories**: configure S3 from the start and decide whether to enable sync.  
 - For **existing repositories**: prefer **full migration (2.1)** instead of hybrid setups.  
-- If sync is used, consider implementing a **download fallback strategy** (try S3 first, then local).  
+THIS: - If sync is used, consider implementing a **download fallback strategy** (try S3 first, then local).  
 - Improve documentation for:  
   - `.env` S3 settings (`S3_BUCKET`, `S3_ENDPOINT`, etc.)  
   - Behavior of `sync.storage.service.enabled`  
