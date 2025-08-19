@@ -12,7 +12,7 @@ When enabled, bitstreams can be uploaded directly into S3 and downloaded by clie
 
 S3 is configured through environment variables in the `.env` or dspace configuration files.
 
-Example `.env` configuration:
+Example of additional `.env` configuration:
 
 ```bash
 S3_STORAGE=1
