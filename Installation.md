@@ -109,7 +109,7 @@ DSPACE_VER refers to the image tag, most are in this list: [[Developing-dev-5#mu
 
 <br>
 
-### Example: S3 configuration in a public `.env` file
+### Example: Public `.env` file
 ```
 INSTANCE=0
 DSPACE_HOST=example.com
