@@ -96,7 +96,7 @@ The storage behavior depends on four factors:
 ## Known Issues & Limitations
 
 - **No fallback download**  
-  If S3 is down or a file is missing, downloads fail even if the file exists locally.  
+  - If S3 is down or a file is missing, downloads fail even if the file exists locally.  
 
 - **Ambiguous `store_number=77`**  
   - Used when `sync.storage.service.enabled=true`.  
@@ -104,10 +104,10 @@ The storage behavior depends on four factors:
   - Suggested improvement: use explicit values (`0=local`, `1=S3`, `2=other`).  
 
 - **Old bitstreams**  
-  Files uploaded before enabling S3 (with `store_number=77` in db) may break when S3 is set as primary. 
+  - Files uploaded before enabling S3 (with `store_number=77` in db) may break when S3 is set as primary. 
 
 - **Limited bucket configuration**
-  S3 Storage integration doesn't allow different Communities|Collections storing bitstreams into different buckets
+  - S3 Storage integration doesn't allow different Communities|Collections storing bitstreams into different buckets
   - _Example:_
     - Community 1 may want to store bitstreams in bucket "bucket_1"
     - Community 2 may want to store bitstreams in bucket "bucket_2"
