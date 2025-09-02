@@ -106,13 +106,10 @@ The storage behavior depends on four factors:
 - **Old bitstreams**  
   Files uploaded before enabling S3 (with `store_number=77` in db) may break when S3 is set as primary. 
 
-- **Limited bucket configuration** 
-  Current S3 storage integration does not support assigning different buckets to different Communities or Collections.
+- **Limited bucket configuration**
+  S3 Storage integration doesn't allow different Communities|Collections storing bitstreams into different buckets
   - _Example:_
     - Community 1 may want to store bitstreams in bucket "bucket_1"
     - Community 2 may want to store bitstreams in bucket "bucket_2"
-    - This use case is not supported, as all S3-stored bitstreams must go into the same configured bucket.
-
-
+    - etc.
 ---
-
