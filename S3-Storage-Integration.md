@@ -108,7 +108,7 @@ The storage behavior depends on four factors:
 
 - **Limited bucket configuration** 
   Current S3 storage integration does not support assigning different buckets to different Communities or Collections.
-  Example:
+  - _Example:_
     - Community 1 may want to store bitstreams in bucket "bucket_1"
     - Community 2 may want to store bitstreams in bucket "bucket_2"
     - This use case is not supported, as all S3-stored bitstreams must go into the same configured bucket.
