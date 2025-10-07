@@ -1,5 +1,5 @@
 # DSpace 7 – Kubernetes
-Download config files from https://dtqst.sharepoint.com/:f:/r/sites/FAL-CLARINDSpace/Shared%20Documents/General/[Kubernetes](https://dtqst.sharepoint.com/:f:/r/sites/FAL-CLARINDSpace/Shared%20Documents/General/Kubernetes?csf=1&web=1&e=QmNGmE)?csf=1&web=1&e=QmNGmE
+Download config files from: https://dtqst.sharepoint.com/:f:/r/sites/FAL-CLARINDSpace/Shared%20Documents/General/[Kubernetes](https://dtqst.sharepoint.com/:f:/r/sites/FAL-CLARINDSpace/Shared%20Documents/General/Kubernetes?csf=1&web=1&e=QmNGmE)?csf=1&web=1&e=QmNGmE
 
 ## Current State
 
@@ -23,7 +23,7 @@ Application Pod (`dspace-deploy` Deployment) with 3 containers in ONE pod:
 - `solr.server` points to `http://localhost:8983/solr` because Solr runs in the same pod
 - CORS origins include the host reverse proxy port (81) and localhost dev values
 
-## Deploy (from repo root or this folder)
+## Deploy
 ```bash
 ./deploy.sh
 kubectl get pods -n dspace -w
