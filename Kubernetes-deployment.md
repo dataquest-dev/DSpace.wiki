@@ -98,9 +98,43 @@ server {
 }
 ```
 
-Browse:
+## Browse:
 ```
 http://dev-10.pc:81/
 http://dev-10.pc:81/server
 http://dev-10.pc:81/solr
+```
+
+## Rancher cloud
+create file kubeconfig.yaml and replace with actual token value
+```yaml
+apiVersion: v1
+kind: Config
+clusters:
+- name: "kuba-cluster"
+  cluster:
+    server: "https://rancher.cloud.e-infra.cz/k8s/clusters/c-m-qvndqhf6"
+
+users:
+- name: "kuba-cluster"
+  user:
+    token: ""
+
+
+contexts:
+- name: "kuba-cluster"
+  context:
+    user: "kuba-cluster"
+    cluster: "kuba-cluster"
+
+current-context: "kuba-cluster"
+```
+
+to deploy on rancher use following commands but the namespace in `kustomization.yaml` and in the `kubectl apply` must match:
+```cmd
+set KUBECONFIG= path/to/kubeconfig.yaml
+kubectl apply -k ./ -n misutka-ns
+
+kubectl get all -n misutka-ns
+kubectl get pods -n misutka-ns
 ```
