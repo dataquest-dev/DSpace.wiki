@@ -43,6 +43,14 @@ minikube delete
 ./deploy.sh
 ```
 
+## Create admin
+```bash
+kubectl exec -n dspace -it <POD-NAME> -c dspace -- /bin/bash
+cd /dspace/bin
+./dspace create-administrator
+kubectl rollout restart deployment/dspace-deploy -n dspace
+```
+
 ## Access Options
 ### A. Direct NodePort
 Find the node IP:
@@ -58,9 +66,7 @@ Then:
 Example snippet (adjust `<node-ip>`):
 ```nginx
 upstream dspace_frontend { server 192.168.49.2:30400; }
-
 upstream dspace_backend { server 192.168.49.2:30808; }
-
 upstream dspace_solr { server 192.168.49.2:31883; }
 
 server {
@@ -86,18 +92,9 @@ server {
     proxy_set_header X-Real-IP         $remote_addr;
     proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
 
-    location /server/ {
-        proxy_pass http://dspace_backend;
-    }
-
-    location / {
-        proxy_pass http://dspace_frontend;
-    }
-
-    location /solr/ {
-        proxy_pass http://dspace_solr/solr/;
-    }
-
+    location /server/ { proxy_pass http://dspace_backend; }
+    location / { proxy_pass http://dspace_frontend; }
+    location /solr/ { proxy_pass http://dspace_solr/solr/; }
 }
 ```
 
