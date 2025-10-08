@@ -57,22 +57,47 @@ Then:
 ### B. Host NGINX Reverse Proxy (Port 81 Consolidation)
 Example snippet (adjust `<node-ip>`):
 ```nginx
-upstream dspace_frontend { server <node-ip>:30400; }
-upstream dspace_backend  { server <node-ip>:30808; }
-upstream dspace_solr     { server <node-ip>:31883; }
+upstream dspace_frontend { server 192.168.49.2:30400; }
+
+upstream dspace_backend { server 192.168.49.2:30808; }
+
+upstream dspace_solr { server 192.168.49.2:31883; }
 
 server {
-  listen 81;
-  server_name dev-10.pc;
 
-  proxy_set_header Host $host;
-  proxy_set_header X-Real-IP $remote_addr;
-  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-  proxy_set_header X-Forwarded-Proto $scheme;
+    listen 81;
+    server_name dev-10.pc;
+    root /var/www/html;
 
-  location /        { proxy_pass http://dspace_frontend; }
-  location /server/ { proxy_pass http://dspace_backend; }
-  location /solr/   { proxy_pass http://dspace_solr/solr/; }
+    client_max_body_size        3000M;
+    proxy_connect_timeout       600;
+    proxy_send_timeout          600;
+    proxy_read_timeout          600;
+    send_timeout                600;
+
+    # Common headers (safe only if no 'include proxy_params' anywhere below)
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_set_header Host              $http_host;
+    proxy_set_header X-Forwarded-Host  $http_host;
+    proxy_set_header X-Forwarded-Port  $server_port;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Forwarded "host=$http_host;proto=$scheme;port=$server_port";
+    proxy_set_header X-Real-IP         $remote_addr;
+    proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
+
+    location /server/ {
+        proxy_pass http://dspace_backend;
+    }
+
+    location / {
+        proxy_pass http://dspace_frontend;
+    }
+
+    location /solr/ {
+        proxy_pass http://dspace_solr/solr/;
+    }
+
 }
 ```
 
