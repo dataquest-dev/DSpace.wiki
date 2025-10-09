@@ -26,4 +26,5 @@ universal:
   preboot: false
 ```
 
-DO NOT ASK ME WHY, FOR I DO NOT KNOW. TRY BOTH VARIANTS, AND SEE IF ANY WORKS. HOW AND WHY IS IT SUDDENLY CHANGED LIKE THIS.
+# Syncing translations
+
