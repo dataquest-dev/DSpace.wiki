@@ -7,6 +7,10 @@ WinSCP
 - Official CESNET tutorial is not completed (https://du.cesnet.cz/cs/navody/object_storage/cesnet_s3/winscp/start) because you must define `bucket`. You can define it following this tutorial: https://infra.engineer/aws/18-connecting-to-an-s3-bucket-using-winscp
 
 
+# Info
+
+* https://du.cesnet.cz/en/navody/object_storage/awscli/start?s[]=s3
+
 ## Novy bucket
 
 * https://access.du.cesnet.cz/#/
