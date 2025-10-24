@@ -11,6 +11,10 @@ WinSCP
 
 * https://du.cesnet.cz/en/navody/object_storage/awscli/start?s[]=s3
 
+## Linky
+* https://einfra.cesnet.cz/fed/registrar/?vo=VO_cuni_nrp&locale=cs
+* https://perun.einfra.cesnet.cz/organizations/4016/resources/13759?idpFilter=fed
+
 ## Novy bucket
 
 * https://access.du.cesnet.cz/#/
