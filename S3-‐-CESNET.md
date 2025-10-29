@@ -4,18 +4,22 @@
 3. Configure client to the CESNET (https:du.cesnet.cz/cs/navody/object_storage/cesnet_s3/start) I used WinSCP.
 
 WinSCP
-- Official CESNET tutorial is not completed (https://du.cesnet.cz/cs/navody/object_storage/cesnet_s3/winscp/start) because you must define `bucket`. You can define it following this tutorial: https://infra.engineer/aws/18-connecting-to-an-s3-bucket-using-winscp
+- Official CESNET tutorial is not complete (https://du.cesnet.cz/cs/navody/object_storage/cesnet_s3/winscp/start) because you must define `bucket`. You can define it following this tutorial: https://infra.engineer/aws/18-connecting-to-an-s3-bucket-using-winscp
 
+
+# Known issues
+
+* CORS - https://github.com/dataquest-dev/DSpace/issues/884
 
 # Info
 
 * https://du.cesnet.cz/en/navody/object_storage/awscli/start?s[]=s3
 
-## Linky
+## Links
 * https://einfra.cesnet.cz/fed/registrar/?vo=VO_cuni_nrp&locale=cs
 * https://perun.einfra.cesnet.cz/organizations/4016/resources/13759?idpFilter=fed
 
-## Novy bucket
+## New bucket
 
 * https://access.du.cesnet.cz/#/
   ```
