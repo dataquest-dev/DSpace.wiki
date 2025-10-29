@@ -18,6 +18,7 @@ WinSCP
 ## Links
 * https://einfra.cesnet.cz/fed/registrar/?vo=VO_cuni_nrp&locale=cs
 * https://perun.einfra.cesnet.cz/organizations/4016/resources/13759?idpFilter=fed
+* https://du.cesnet.cz/cs/navody/object_storage/awscli/start
 
 ## New bucket
 
