@@ -23,3 +23,16 @@ WinSCP
    User: XXX
    Endpoint: https://s3.cl4.du.cesnet.cz 
   ```
+
+# CLI
+
+`.aws/credentials`
+```
+[ceph]
+aws_access_key_id=YYY
+aws_secret_access_key=XXX
+```
+then 
+```bash
+aws --profile ceph --endpoint-url https://s3.cl4.du.cesnet.cz s3api list-buckets
+```
