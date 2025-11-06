@@ -53,9 +53,9 @@ When uploading this file thru GUI, (as specified [here](For-Users#Uploading-file
 ## Accounts on [dev-5.pc](http://dev-5.pc/)
 
 ### Admin:
-Name: test@test.edu
+Name: dspace.admin.dev@dataquest.sk
 Password: admin
 
 ### User:
-Name: user@test.edu
+Name: dspace.user.dev@dataquest.sk
 Password: user
