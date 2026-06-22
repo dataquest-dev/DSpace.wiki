@@ -35,11 +35,11 @@ dspace health-report
 ```
 
 ```bash
-dspace health-report -c 0 3
+dspace health-report -c 0 -c 3
 ```
 
 ```bash
-dspace health-report -f 14 -r /tmp/health-report.txt
+dspace health-report -f 14 -r health-report.txt
 ```
 
 ```bash
