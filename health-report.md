@@ -80,13 +80,14 @@ dspace report-diff --source 101 --target 110
 4. Optional check filter:
 
 ```bash
-dspace report-diff -s 101 -t 110 -c 1
+dspace report-diff -s 101 -t 110 -c 0 -c 3
 ```
 
 ### Behavior details
 
 - If `-s` and `-t` are both missing, the latest two reports are compared.
-- If only one of `-s` or `-t` is provided, the missing side is auto-filled from latest reports.
+- If only `--source` is provided, the missing `--target` is auto-filled from latest reports.
+- If only `--target` is provided, the missing `--source` is auto-filled from latest reports.
 - Invalid `-m` value logs a warning and listing continues without a limit.
 - Invalid `-c` value logs a warning and comparison continues with all checks.
 - Non-positive or non-existing report IDs stop the comparison with a clear message.
@@ -105,8 +106,7 @@ When reports have no common checks, output is concise and focuses on summary and
 ## Practical tips
 
 - Keep periodic `health-report` snapshots so diffs are meaningful.
-- Before comparing, always run `report-diff -l` to identify correct IDs.
-- Use `-c` when focusing on one subsystem.
+- Use `-c` when focusing on one or more particular checks.
 - Use `-r` on `health-report` when you need a file artifact for incident tickets.
 
 ## Troubleshooting
