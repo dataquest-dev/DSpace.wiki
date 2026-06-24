@@ -151,6 +151,126 @@ Compare only selected checks by ID:
   dspace report-diff -s 101 -t 110 -c 1
 ```
 
+## Example outputs
+
+`dspace health-report -c 0 -c 1`
+
+```
+HEALTH REPORT 3:
+
+######################
+
+General Information:
+Generated: 2026-06-24 14:06:39
+From - Till: 2026-06-17 - 2026-06-24
+Url: https://dev-5.pc:8443/repository/
+
+Assetstore size     : 160 GB
+Log dir size        : 62 MB
+
+######################
+
+Item summary:
+Community [Digital Humanities]: 1170
+Community [Language Resources]: 1392
+Community [Teaching materials]: 0
+
+Collection sizes:
+	Digital Humanities > LINDAT / CLARIAH-CZ > LINDAT / CLARIAH-CZ DH Data:  392 KB
+	Digital Humanities > NFA > Austerity Measures During the Protectorate of Bohemia and Moravia:  276 KB
+	Digital Humanities > NFA > Birth of Czechoslovakia and celebrations of its anniversaries:  92 KB
+	Digital Humanities > NFA > Board of Trustees for the Education of Youth in Bohemia and Moravia:  230 KB
+	Digital Humanities > NFA > Bohumil Vesely Gallery:  4 MB
+	Digital Humanities > NFA > Health and Social Welfare in the Czech Lands:  337 KB
+	Digital Humanities > NFA > Memorable Funerals:  312 KB
+	Digital Humanities > NFA > Prague Urban Development in the First Half of the 20th Century:  266 KB
+	Digital Humanities > NFA > The Heydrich Terror:  148 KB
+	Digital Humanities > NFA > The Munich Agreement:  174 KB
+	Digital Humanities > NFA > The National Theatre throughout history:  179 KB
+	Language Resources > LINDAT / CLARIAH-CZ > LINDAT / CLARIAH-CZ Data & Tools:  313 GB
+	Language Resources > LINDAT / CLARIAH-CZ > LINDAT / CLARIAH-CZ Web Services:  163 KB
+	Language Resources > LRT + Open Submissions > LRT + Open Submissions Data & Tools:  6 GB
+	Language Resources > Wikitongues > Wikitongues Oral Histories:  752 KB
+Total size:              319 GB
+Resource without policy: 8
+Deleted bitstreams:      20
+Orphan bitstreams:       0 []
+
+Published items (archived, not withdrawn): 2562
+Withdrawn items: 481
+Not published items (in workspace or workflow mode): 334
+	In Stage -1: 3
+	In Stage 1: 198
+	In Stage 2: 36
+	In Stage 3: 14
+	In Stage 4: 15
+	In Stage 5: 56
+	In Stage 6: 11
+	Waiting for approval (workflow items): 3
+Count Bitstream           : 12081
+Count Bundle              : 4130
+Count Collection          : 16
+Count Community           : 8
+Count MetadataValue       : 159045
+Count EPerson             : 1722
+Count Item                : 3381
+Count Handle              : 5429
+Count Group               : 49
+Count BasicWorkflowItem   : 3
+Count WorkspaceItem       : 333
+```
+
+`dspace report-diff -s 2 -t 3`
+
+```
+LINDAT/CLARIAH-CZ digital library at the Institute of Formal and Applied Linguistics (ÚFAL): Repository Health Report Diff
+
+Section 1: Executive Summary
+
+Report Type: healthcheck
+Source Report: ID 2 at 2026-06-24 14:04:51.021
+Target Report: ID 3 at 2026-06-24 14:06:39.497
+Report Period: 1 minute 48 seconds
+
+Key Changes Between Reports
+=================================================================
+| Field              | Source: ID 2 | Target: ID 3 | Difference |
+=================================================================
+| Log Directory Size | 62.11 MB     | 62.19 MB     | +80.05 KB  |
+| Items              | 3380         | 3381         | +1         |
+| Published Items    | 2561         | 2562         | +1         |
+| Bitstreams         | 12078        | 12081        | +3         |
+| Bundles            | 4128         | 4130         | +2         |
+| Metadata Values    | 159014       | 159045       | +31        |
+| Handles            | 5428         | 5429         | +1         |
+=================================================================
+
+Section 2: Skipped Checks
+
+The following checks could not be compared because they were not present in both reports.
+
+Only in source report (ID 2):
+  - License summary
+
+Section 3: Detailed Change Log
+
+Changes Summary
+- Total operations: 11 (11 REPLACE)
+- Fields modified: 11
+
+- REPLACE at /checks/0/report/generated: "2026-06-24 14:04:46" -> "2026-06-24 14:06:39"
+- REPLACE at /checks/0/report/directoryStats/0/size_bytes: 172661437353 -> 172662493126
+- REPLACE at /checks/0/report/directoryStats/1/size_bytes: 65132075 -> 65214043
+- REPLACE at /checks/1/report/publishedItems: 2561 -> 2562
+- REPLACE at /checks/1/report/collectionsSizesInfo/collectionSizes/4/size: "3 MB" -> "4 MB"
+- REPLACE at /checks/1/report/itemsCount: 3380 -> 3381
+- REPLACE at /checks/1/report/metadataValuesCount: 159014 -> 159045
+- REPLACE at /checks/1/report/handlesCount: 5428 -> 5429
+- REPLACE at /checks/1/report/bundlesCount: 4128 -> 4130
+- REPLACE at /checks/1/report/bitstreamsCount: 12078 -> 12081
+- REPLACE at /checks/1/report/communities/0/size: 1169 -> 1170
+```
+
 ## Developer notes
 
 - Check selection comes from `dspace/config/modules/healthcheck.cfg`.
