@@ -3,7 +3,7 @@
 **One gateway (Docker, port 8443) = one Shibboleth SP for ALL repositories on dev-20.**
 Test IdPs live on dev-5.pc:8444. Host nginx (8613–8643) is NOT touched.
 
-Result: `https://dev-20.pc:8443/repository/home` → *Log in with Shibboleth* → IdP1/IdP2 → back in DSpace.
+Result: [https://dev-20.pc:8443/repository/home](https://dev-20.pc:8443/repository/home) → *Log in with Shibboleth* → IdP1/IdP2 → back in DSpace.
 Test user: `bfu` / `password` (all LDAP users in [dockerized-idp-testbed](https://github.com/dataquest-dev/dockerized-idp-testbed) `ldap/users.ldif`, password always `password`).
 
 ---
@@ -13,9 +13,9 @@ Test user: `bfu` / `password` (all LDAP users in [dockerized-idp-testbed](https:
 | word | what it is | here |
 |---|---|---|
 | **IdP** | checks username + password, says "this is bfu" | dev-5.pc:8444 `/idp` (`https://idptestbed/idp/shibboleth`), `/idp2` (`https://someother/idp/shibboleth`, does NOT send `eppn`) |
-| **SP** | checks IdP's signed answer, creates session, gives user attributes to app | container `dev20-shib-sp-1` on dev-20, entityID `https://dev-20.pc:8443/shibboleth-sp` |
+| **SP** | checks IdP's signed answer, creates session, gives user attributes to app | container `dev20-shib-sp-1` on dev-20, entityID [https://dev-20.pc:8443/shibboleth-sp](https://dev-20.pc:8443/shibboleth-sp) |
 | **metadata** | XML "ID card": entityID + URLs + public cert | SP knows IdP metadata, IdP knows SP metadata. **Both directions needed.** |
-| **ACS** | SP URL where browser POSTs IdP answer | `https://dev-20.pc:8443/Shibboleth.sso/SAML2/POST` |
+| **ACS** | SP URL where browser POSTs IdP answer | [https://dev-20.pc:8443/Shibboleth.sso/SAML2/POST](https://dev-20.pc:8443/Shibboleth.sso/SAML2/POST) |
 | **DSpace** | reads attribute headers on `/server/api/authn/shibboleth`, logs user in | `dspace8643` + `dspace-angular8643` |
 
 ## How it works
@@ -158,10 +158,10 @@ sed 's#https://dev-5.pc:8443/#https://dev-5.pc:8444/#g' idp1.xml > conf/idp1-met
 ---
 
 ## Test in browser
-1. `https://dev-20.pc:8443/repository/home` → accept cert → *Log in* → *Log in with Shibboleth*
+1. [https://dev-20.pc:8443/repository/home](https://dev-20.pc:8443/repository/home) → accept cert → *Log in* → *Log in with Shibboleth*
 2. IdP1 → `bfu` / `password` (accept dev-5:8444 cert) → back in DSpace (agreement / logged in)
 3. private window → IdP2 (no `eppn` → may end on `login/missing-headers` = attribute mapping, not SP)
-4. dev-5 old login still works: `https://dev-5.pc:8443/repository/home`
+4. dev-5 old login still works: [https://dev-5.pc:8443/repository/home](https://dev-5.pc:8443/repository/home)
 
 | you see | cause |
 |---|---|
